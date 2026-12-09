@@ -1,6 +1,13 @@
 RewriteEngine On
 
 # ==========================================
+# 0. SERVICES HUB
+# ==========================================
+# /services is a folder AND a page; serve the page at the clean URL.
+RewriteRule ^services/?$ services.html [L]
+
+
+# ==========================================
 # 1. GLOBAL .HTML REMOVAL (FOR ALL FILES)
 # ==========================================
 

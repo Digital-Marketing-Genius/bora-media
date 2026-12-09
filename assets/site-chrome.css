@@ -1,0 +1,112 @@
+/* Shared site header and footer for boramedianetwork.com.
+   Everything is scoped to #bm-header and #bm-footer so page-level styles cannot change it.
+   Markup lives in partials/ and is applied to every page by tools/build_site.py. */
+
+#bm-header, #bm-footer{
+  --bm-ink:#061A38; --bm-muted:#F6F8FB; --bm-aqua:#19D0C9; --bm-blue:#3B73FF;
+  --bm-shadow:0 8px 30px rgba(6,26,56,.08);
+  font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;
+  color:var(--bm-ink); text-align:left; letter-spacing:normal;
+}
+#bm-header *, #bm-footer *{box-sizing:border-box;margin:0;padding:0}
+#bm-header a, #bm-footer a{color:inherit;text-decoration:none;background:none;border:0;box-shadow:none}
+#bm-header a::after, #bm-header a::before, #bm-footer a::after, #bm-footer a::before{content:none}
+#bm-header ul, #bm-footer ul{list-style:none}
+#bm-header img, #bm-footer img{max-width:100%;height:auto;display:block}
+#bm-header svg, #bm-footer svg{display:inline-block}
+#bm-header .bm-container, #bm-footer .bm-container{max-width:1200px;margin:0 auto;padding:0 20px;width:100%}
+
+/* ---------- Header ---------- */
+#bm-header{position:sticky;top:0;z-index:1000;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.06);border:0;padding:0;margin:0;width:100%}
+#bm-header .bm-header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:16px}
+#bm-header .bm-brand{display:flex;align-items:center;gap:10px;color:var(--bm-ink);font-weight:700;letter-spacing:.2px}
+#bm-header .bm-brand img{width:34px;height:34px;border-radius:8px}
+#bm-header .bm-brand span{font-size:18px;line-height:1}
+
+#bm-header .bm-nav{display:block;position:static;background:none}
+#bm-header .bm-nav > ul{display:flex;align-items:center;gap:26px}
+#bm-header .bm-nav > ul > li{position:static}
+#bm-header .bm-nav > ul > li > a,
+#bm-header .bm-dd-toggle{display:inline-flex;align-items:center;gap:4px;color:var(--bm-ink);padding:8px 0;font:inherit;font-weight:600;position:relative;background:none;border:0;cursor:pointer}
+#bm-header .bm-nav > ul > li > a::after,
+#bm-header .bm-dd-toggle::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--bm-aqua);transition:width .2s ease}
+#bm-header .bm-nav > ul > li > a:hover::after,
+#bm-header .bm-nav > ul > li > a[aria-current="page"]::after,
+#bm-header .bm-has-mega:hover .bm-dd-toggle::after,
+#bm-header .bm-dd-toggle[aria-current="page"]::after{width:100%}
+#bm-header .bm-chev{width:16px;height:16px;transition:transform .2s ease}
+#bm-header .bm-has-mega:hover .bm-chev, #bm-header .bm-has-mega.bm-open .bm-chev{transform:rotate(180deg)}
+
+#bm-header .bm-mega{position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid rgba(6,26,56,.08);box-shadow:0 24px 40px rgba(6,26,56,.12);display:none}
+#bm-header .bm-has-mega:hover .bm-mega, #bm-header .bm-has-mega.bm-open .bm-mega, #bm-header .bm-has-mega:focus-within .bm-mega{display:block}
+#bm-header .bm-mega-inner{max-width:1200px;margin:0 auto;padding:26px 20px 22px;display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+#bm-header .bm-mega h3{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--bm-blue);margin-bottom:10px}
+#bm-header .bm-mega h3 a{color:inherit}
+#bm-header .bm-mega li a{display:block;padding:6px 8px;margin:0 -8px;border-radius:8px;font-size:14.5px;font-weight:500;line-height:1.35;color:var(--bm-ink)}
+#bm-header .bm-mega li a:hover{background:rgba(25,208,201,.12)}
+#bm-header .bm-mega-foot{max-width:1200px;margin:0 auto;padding:14px 20px 18px;border-top:1px solid rgba(6,26,56,.08);display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px}
+#bm-header .bm-mega-foot p{color:rgba(6,26,56,.7)}
+#bm-header .bm-mega-foot a{font-weight:700;color:var(--bm-blue)}
+
+#bm-header .bm-btn{background:var(--bm-blue);color:#fff;border:0;border-radius:12px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;transition:transform .15s ease,filter .2s ease;line-height:1.4}
+#bm-header .bm-btn:hover{transform:translateY(-1px);filter:brightness(.95)}
+#bm-header .bm-btn.bm-outline{background:#fff;color:var(--bm-ink);border:1px solid rgba(6,26,56,.12)}
+
+#bm-header .bm-hamburger{display:none;width:44px;height:44px;border:0;background:transparent;cursor:pointer;border-radius:12px;padding:0}
+#bm-header .bm-hamburger:focus-visible{outline:2px solid var(--bm-aqua)}
+#bm-header .bm-hamburger .bm-bar{display:block;width:24px;height:2px;margin:5px auto;background:var(--bm-ink);transition:.25s}
+#bm-header.bm-menu-open .bm-hamburger .bm-bar:nth-child(1){transform:translateY(7px) rotate(45deg)}
+#bm-header.bm-menu-open .bm-hamburger .bm-bar:nth-child(2){opacity:0}
+#bm-header.bm-menu-open .bm-hamburger .bm-bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+#bm-header .bm-mobile-panel{display:none;background:#fff;border-top:1px solid rgba(6,26,56,.08);padding:10px 20px 18px;max-height:calc(100vh - 68px);overflow-y:auto}
+#bm-header.bm-menu-open .bm-mobile-panel{display:block}
+#bm-header .bm-mobile-panel > a, #bm-header .bm-mobile-panel summary{display:block;padding:11px 4px;color:var(--bm-ink);font-weight:600;border-bottom:1px solid rgba(6,26,56,.06);cursor:pointer;list-style:none}
+#bm-header .bm-mobile-panel summary::-webkit-details-marker{display:none}
+#bm-header .bm-mobile-panel summary::after{content:"+";float:right;font-weight:700;color:var(--bm-blue)}
+#bm-header .bm-mobile-panel details[open] > summary::after{content:"\2212"}
+#bm-header .bm-mobile-group{padding:6px 0 10px 12px}
+#bm-header .bm-mobile-group h4{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--bm-blue);margin:10px 0 2px}
+#bm-header .bm-mobile-group a{display:block;padding:7px 4px;font-size:15px;color:rgba(6,26,56,.85)}
+#bm-header .bm-mobile-panel .bm-btn{margin-top:14px;width:100%}
+
+@media (max-width:1100px){
+  #bm-header .bm-mega-inner{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:900px){
+  #bm-header .bm-nav, #bm-header .bm-header-cta{display:none}
+  #bm-header .bm-hamburger{display:block}
+}
+
+/* ---------- Footer ---------- */
+#bm-footer{background:var(--bm-muted);padding:60px 0 0;margin:0;border:0;width:100%;display:block}
+#bm-footer .bm-f-cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;align-items:start;padding-bottom:40px}
+#bm-footer .bm-f-col{min-width:0}
+#bm-footer .bm-f-col h4{font-size:16px;margin-bottom:12px;font-weight:700;color:var(--bm-ink)}
+#bm-footer .bm-f-col p{color:rgba(6,26,56,.75);margin-top:10px;font-size:16px}
+#bm-footer .bm-footer-logo{display:flex;align-items:center;gap:12px;color:var(--bm-ink);font-weight:900;font-size:18px}
+#bm-footer .bm-footer-logo img{width:34px;height:34px;border-radius:8px}
+#bm-footer .bm-f-links{margin-top:10px}
+#bm-footer .bm-f-links li{margin:10px 0}
+#bm-footer .bm-f-links a{color:rgba(6,26,56,.75);font-size:16px}
+#bm-footer .bm-f-links a:hover{color:var(--bm-ink)}
+#bm-footer .bm-social{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
+#bm-footer .bm-social a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(59,115,255,.18),rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12);color:var(--bm-ink)}
+#bm-footer .bm-social svg{width:18px;height:18px}
+#bm-footer .bm-f-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:24px 0;border-top:1px solid rgba(6,26,56,.1)}
+#bm-footer .bm-f-bottom p, #bm-footer .bm-f-bottom a{font-size:14px;color:rgba(6,26,56,.75)}
+#bm-footer .bm-mini{display:flex;gap:24px}
+#bm-footer .bm-mini a:hover{color:var(--bm-ink)}
+@media (max-width:860px){ #bm-footer .bm-f-cols{grid-template-columns:repeat(2,1fr);gap:40px} }
+@media (max-width:620px){ #bm-footer .bm-f-bottom{flex-direction:column;text-align:center} #bm-footer .bm-mini{flex-wrap:wrap;justify-content:center} }
+@media (max-width:520px){ #bm-footer .bm-f-cols{grid-template-columns:1fr} }
+/* Hover bridge so the mega menu stays open while the pointer moves down to it. */
+#bm-header .bm-mega::before{content:"";position:absolute;left:0;right:0;top:-26px;height:26px}
+/* Guard the mega menu against page-level "nav ul / nav li / nav a" rules. */
+#bm-header .bm-mega ul{display:block;gap:0;flex-direction:column}
+#bm-header .bm-mega li{display:block;margin:0;position:static}
+#bm-header .bm-mega-inner > div{display:block;min-width:0}
+#bm-header .bm-mega a{position:static;font-weight:500;padding:6px 8px}
+#bm-header .bm-mega h3 a{padding:0;margin:0;font-weight:800;display:inline}
+#bm-header .bm-mega-foot a{font-weight:700;padding:0;display:inline}
+#bm-header .bm-mobile-panel > a.bm-btn{display:flex;color:#fff;justify-content:center;border-bottom:0;padding:12px 16px;margin-top:14px}

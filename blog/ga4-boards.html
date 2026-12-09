@@ -12,7 +12,7 @@
 
 <!-- Open Graph -->
 <meta property="og:title" content="Build a GA4 Dashboard that Your Exec Team Will Actually Use" />
-<meta property="og:description" content="A practical framework for GA4 dashboards execs will actually open: relevance, clarity, action—plus real before/after examples." />
+<meta property="og:description" content="A practical framework for GA4 dashboards execs will actually open: relevance, clarity, action, plus real before/after examples." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://www.boramedianetwork.com/blog/ga4-boards" />
 <meta property="og:image" content="https://www.boramedianetwork.com/images/og/ga4-exec-dashboard.jpg" />
@@ -121,27 +121,22 @@
   }
 </style>
   <link rel="stylesheet" href="/assets/blog-standard.css">
+  <link rel="stylesheet" href="/assets/site-chrome.css?v=20261209">
 </head>
 <body>
 <!-- GTM (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KS8JBDTG" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- Header -->
-<header>
-  <div class="container header-inner">
-    <a class="brand" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo"><span>Bora Media</span></a>
-    <nav aria-label="Primary">
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/services">Services</a></li>
-        <li><a href="/case-studies">Case Studies</a></li>
-        <li><a href="/resources">Resources</a></li>
-        <li><a href="/contact">Contact</a></li>
-      </ul>
-    </nav>
-    <button class="btn" onclick="location.href='/contact'">Book a Call</button>
-  </div>
-</header>
+<header id="bm-header">
+    <div class="bm-header-inner">
+      <a class="bm-brand" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+      <nav class="bm-nav" aria-label="Primary navigation"><ul><li><a href="/">Home</a></li><li class="bm-has-mega"><a class="bm-dd-toggle" href="/services" aria-haspopup="true">Services <svg class="bm-chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a><div class="bm-mega" aria-label="Services menu"><div class="bm-mega-inner"><div><h3><a href="/services/websites-landing-pages">Websites</a></h3><ul><li><a href="/services/web-design-development">Web Design &amp; Development</a></li><li><a href="/services/performance-websites">Performance Websites</a></li><li><a href="/services/landing-pages">Landing Pages</a></li><li><a href="/services/conversion-rate-optimization">Conversion-Rate Optimization</a></li></ul></div><div><h3><a href="/services/digital-advertising">Digital Advertising</a></h3><ul><li><a href="/services/google-ads">Google Ads</a></li><li><a href="/services/meta-ads">Meta Ads</a></li><li><a href="/services/linkedin-ads">LinkedIn Ads</a></li><li><a href="/services/search-engine-optimization">Search Engine Optimization</a></li><li><a href="/services/tracking-and-analytics">Tracking and Analytics</a></li></ul></div><div><h3><a href="/services#ai">AI Services</a></h3><ul><li><a href="/services/ai-agent-creation">AI Agent Creation</a></li><li><a href="/services/ai-automation">AI Automation</a></li><li><a href="/services/ai-discovery-engine">AI Discovery Engine</a></li></ul></div><div><h3><a href="/services#strategy">Strategy</a></h3><ul><li><a href="/services/digital-marketing-strategy">Digital Marketing Strategy</a></li><li><a href="/services/strategic-acquisition-mapping">Strategic Acquisition Mapping</a></li><li><a href="/services/consultancy">Consultancy</a></li></ul></div><div><h3><a href="/services/marketing-automation">Automation</a></h3><ul><li><a href="/services/email-sms-automation">Email &amp; SMS Automation</a></li><li><a href="/services/crm-implementation">CRM Implementation</a></li></ul></div><div><h3><a href="/services/branding-design">Creative</a></h3><ul><li><a href="/services/branding">Branding</a></li><li><a href="/services/graphic-design">Graphic Design</a></li><li><a href="/services/ad-creative">Ad Creative</a></li><li><a href="/services/sales-enablement-material">Sales Enablement Material</a></li></ul></div></div><div class="bm-mega-foot"><p>21 services across websites, advertising, AI, strategy, automation and creative.</p><a href="/services">View all services &rarr;</a></div></div></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/resources">Resources</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></nav>
+      <a class="bm-btn bm-header-cta" href="/contact">Book a Call</a>
+      <button class="bm-hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel"><span class="bm-bar"></span><span class="bm-bar"></span><span class="bm-bar"></span></button>
+    </div>
+    <div class="bm-mobile-panel" id="mobilePanel" aria-label="Mobile navigation"><a href="/">Home</a><details><summary>Services</summary><div class="bm-mobile-group"><a href="/services"><strong>All services</strong></a><h4>Websites</h4><a href="/services/web-design-development">Web Design &amp; Development</a><a href="/services/performance-websites">Performance Websites</a><a href="/services/landing-pages">Landing Pages</a><a href="/services/conversion-rate-optimization">Conversion-Rate Optimization</a><h4>Digital Advertising</h4><a href="/services/google-ads">Google Ads</a><a href="/services/meta-ads">Meta Ads</a><a href="/services/linkedin-ads">LinkedIn Ads</a><a href="/services/search-engine-optimization">Search Engine Optimization</a><a href="/services/tracking-and-analytics">Tracking and Analytics</a><h4>AI Services</h4><a href="/services/ai-agent-creation">AI Agent Creation</a><a href="/services/ai-automation">AI Automation</a><a href="/services/ai-discovery-engine">AI Discovery Engine</a><h4>Strategy</h4><a href="/services/digital-marketing-strategy">Digital Marketing Strategy</a><a href="/services/strategic-acquisition-mapping">Strategic Acquisition Mapping</a><a href="/services/consultancy">Consultancy</a><h4>Automation</h4><a href="/services/email-sms-automation">Email &amp; SMS Automation</a><a href="/services/crm-implementation">CRM Implementation</a><h4>Creative</h4><a href="/services/branding">Branding</a><a href="/services/graphic-design">Graphic Design</a><a href="/services/ad-creative">Ad Creative</a><a href="/services/sales-enablement-material">Sales Enablement Material</a></div></details><a href="/case-studies">Case Studies</a><a href="/resources">Resources</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a class="bm-btn" href="/contact">Book a Call</a></div>
+  </header>
 
 <!-- Hero -->
 <section class="hero">
@@ -167,7 +162,7 @@
     <meta itemprop="datePublished" content="2025-09-30" />
     <meta itemprop="dateModified" content="2025-09-30" />
 
-    <p>I've sat through dozens of executive meetings where marketers present GA4 dashboards filled with sessions, bounce rates, and pageviews—only to watch executives' eyes glaze over within minutes.</p>
+    <p>I've sat through dozens of executive meetings where marketers present GA4 dashboards filled with sessions, bounce rates, and pageviews, only to watch executives' eyes glaze over within minutes.</p>
     <p>The problem isn't that executives don't care about data. It's that most GA4 dashboards are built for marketers, not decision-makers.</p>
     <p>After building analytics systems for dozens of clients at Bora Media Network, I've learned that the difference between a dashboard that gets ignored and one that drives decisions comes down to three things: <strong>relevance, clarity, and action.</strong></p>
     <p>Here's how to build a GA4 dashboard your exec team will actually use.</p>
@@ -191,7 +186,7 @@
     <p>Before you open GA4, ask yourself: <strong>What decisions do executives need to make?</strong></p>
     <p>In my experience working with leadership teams, they typically want answers to these questions:</p>
     <ol>
-      <li><strong>Is marketing generating revenue?</strong> (Not traffic—revenue)</li>
+      <li><strong>Is marketing generating revenue?</strong> (Not traffic, revenue)</li>
       <li><strong>What's our customer acquisition cost?</strong> (And is it sustainable?)</li>
       <li><strong>Which channels are working?</strong> (Where should we invest more?)</li>
       <li><strong>Are we improving over time?</strong> (Month-over-month and year-over-year trends)</li>
@@ -231,7 +226,7 @@
       <li>New vs. returning user split by channel</li>
       <li>Top converting landing pages</li>
     </ul>
-    <p>Use clear visualizations—bar charts work better than pie charts for comparing channels.</p>
+    <p>Use clear visualizations: bar charts work better than pie charts for comparing channels.</p>
 
     <h3>4. Add Context with Trends</h3>
     <p>Static numbers mean nothing without context. Show how performance is changing over time.</p>
@@ -271,7 +266,7 @@
     <p>Executives often review dashboards in under 60 seconds. Design for that reality.</p>
     <ul>
       <li>Use color intentionally (green for good, red for alerts, gray for neutral)</li>
-      <li>Add clear labels—no jargon or abbreviations</li>
+      <li>Add clear labels: no jargon or abbreviations</li>
       <li>Include brief insight text boxes (1–2 sentences max)</li>
       <li>Use comparison metrics (vs. last period) liberally</li>
     </ul>
@@ -390,14 +385,14 @@
     <p>Include 2–3 bullets on what changed and why so leaders don’t have to dig for meaning.</p>
 
     <h3>4. Ask for Feedback</h3>
-    <p>After the first month, ask what’s missing or unnecessary—then iterate.</p>
+    <p>After the first month, ask what’s missing or unnecessary, then iterate.</p>
 
     <h3>5. Update Regularly</h3>
     <p>As priorities shift, keep the dashboard aligned. A stale dashboard becomes shelfware.</p>
 
     <h2>The Bottom Line</h2>
     <p>Your GA4 dashboard should be a decision-making tool, not a data dump. Start with business questions, connect metrics to outcomes, keep it simple, add context, and make it scannable.</p>
-    <p>Do this, and you’ll build a dashboard that executives actually open, reference in meetings, and use to make smarter marketing investments—and you’ll move from data reporter to strategic advisor.</p>
+    <p>Do this, and you’ll build a dashboard that executives actually open, reference in meetings, and use to make smarter marketing investments, and you’ll move from data reporter to strategic advisor.</p>
 
     <div class="callout">
       <p><strong>Need help building a dashboard that drives decisions?</strong> At Bora Media Network, we build custom analytics systems that connect marketing activity to business outcomes. <a href="/contact" style="color:#8AF1EC;font-weight:800">Get in touch</a>.</p>
@@ -417,7 +412,7 @@
     </div>
     <div class="promo">
       <h4>Want help implementing this?</h4>
-      <p>We’ll design your executive dashboard, instrument GA4, and connect ad/CRM data—so you can scale with confidence.</p>
+      <p>We’ll design your executive dashboard, instrument GA4, and connect ad/CRM data, so you can scale with confidence.</p>
       <button class="btn" onclick="location.href='/contact'">Book a Strategy Call</button>
     </div>
   </aside>
@@ -431,56 +426,24 @@
   </div>
 </section>
 
-<footer>
-  <div class="container">
-    <div class="f-cols">
-      <div>
-        <a class="footer-logo" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo"><strong>Bora Media</strong></a>
-        <p style="margin-top:8px;color:rgba(6,26,56,.8)">Data-driven marketing that delivers measurable growth.</p>
-          <div class="social" aria-label="Social media" style="display:flex;gap:12px;margin-top:14px;flex-wrap:wrap">
-            <a href="https://www.youtube.com/@BoraMediaAgency" target="_blank" rel="noopener noreferrer" aria-label="YouTube" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M23 12s0-3-1-4a3 3 0 0 0-2-2C18 5 12 5 12 5s-6 0-8 1a3 3 0 0 0-2 2C1 9 1 12 1 12s0 3 1 4a3 3 0 0 0 2 2c2 1 8 1 8 1s6 0 8-1a3 3 0 0 0 2-2c1-1 1-4 1-4ZM10 8l6 4-6 4V8Z" fill="currentColor"/></svg></a>
-            <a href="https://www.linkedin.com/company/bora-media-network/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 8h2.9v13H3V8Zm6 0h2.8v1.8h.1c.4-.8 1.5-2 3.4-2 3.6 0 4.3 2.3 4.3 5.2V21H17V14.7c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V8Z" fill="currentColor"/></svg></a>
-            <a href="https://www.instagram.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M16 2H8A6 6 0 0 0 2 8v8a6 6 0 0 0 6 6h8a6 6 0 0 0 6-6V8a6 6 0 0 0-6-6Zm4 14a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4Zm-8 1.5A4.5 4.5 0 1 0 7.5 13 4.51 4.51 0 0 0 12 17.5Zm5-9.9a1.1 1.1 0 1 0-1.1-1.1 1.1 1.1 0 0 0 1.1 1.1Z" fill="currentColor"/></svg></a>
-            <a href="https://www.facebook.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.2l.8-3H14V9Z" fill="currentColor"/></svg></a>
-          </div>
+<footer id="bm-footer">
+    <div class="bm-container">
+      <div class="bm-f-cols">
+        <div class="bm-f-col">
+          <a class="bm-footer-logo" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+          <p>Data-driven marketing that delivers measurable growth.</p>
+          <div class="bm-social" aria-label="Social media"><a href="https://www.youtube.com/@BoraMediaAgency" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M23 12s0-3-1-4a3 3 0 0 0-2-2C18 5 12 5 12 5s-6 0-8 1a3 3 0 0 0-2 2C1 9 1 12 1 12s0 3 1 4a3 3 0 0 0 2 2c2 1 8 1 8 1s6 0 8-1a3 3 0 0 0 2-2c1-1 1-4 1-4ZM10 8l6 4-6 4V8Z" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/bora-media-network/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 8h2.9v13H3V8Zm6 0h2.8v1.8h.1c.4-.8 1.5-2 3.4-2 3.6 0 4.3 2.3 4.3 5.2V21H17V14.7c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V8Z" fill="currentColor"/></svg></a><a href="https://www.instagram.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 2H8A6 6 0 0 0 2 8v8a6 6 0 0 0 6 6h8a6 6 0 0 0 6-6V8a6 6 0 0 0-6-6Zm4 14a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4Zm-8 1.5A4.5 4.5 0 1 0 7.5 13 4.51 4.51 0 0 0 12 17.5Zm5-9.9a1.1 1.1 0 1 0-1.1-1.1 1.1 1.1 0 0 0 1.1 1.1Z" fill="currentColor"/></svg></a><a href="https://www.facebook.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.2l.8-3H14V9Z" fill="currentColor"/></svg></a></div>
+        </div>
+        <div class="bm-f-col"><h4>Services</h4><ul class="bm-f-links"><li><a href="/services/websites-landing-pages">Websites</a></li><li><a href="/services/digital-advertising">Digital Advertising</a></li><li><a href="/services#ai">AI Services</a></li><li><a href="/services#strategy">Strategy</a></li><li><a href="/services/marketing-automation">Automation</a></li><li><a href="/services/branding-design">Creative</a></li><li><a href="/services">All Services</a></li></ul></div>
+        <div class="bm-f-col"><h4>Company</h4><ul class="bm-f-links"><li><a href="/about">About Us</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/careers">Careers</a></li><li><a href="/contact">Contact</a></li></ul></div>
+        <div class="bm-f-col"><h4>Resources</h4><ul class="bm-f-links"><li><a href="/blog">Blog</a></li><li><a href="/guides">Guides</a></li><li><a href="/webinars">Webinars</a></li><li><a href="/resource/marketing-budget-calculator">Budget Calculator</a></li><li><a href="/faq">FAQ</a></li></ul></div>
       </div>
-      <div>
-        <h4>Services</h4>
-        <ul class="f-links">
-          <li><a href="/services/digital-advertising">Digital Advertising</a></li>
-          <li><a href="/services/websites-landing-pages">Websites &amp; Landing Pages</a></li>
-          <li><a href="/services/branding-design">Branding &amp; Design</a></li>
-          <li><a href="/services/marketing-automation">Marketing Automation</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Company</h4>
-        <ul class="f-links">
-          <li><a href="/about">About Us</a></li>
-          <li><a href="/case-studies">Case Studies</a></li>
-          <li><a href="/careers">Careers</a></li>
-          <li><a href="/contact">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Resources</h4>
-        <ul class="f-links">
-          <li><a href="/blog">Blog</a></li>
-          <li><a href="/resources">Resource Library</a></li>
-          <li><a href="/resources/marketing-glossary">Glossary</a></li>
-          <li><a href="/bootcamp">Digital Marketing Bootcamp</a></li>
-        </ul>
+      <div class="bm-f-bottom">
+        <p>&copy; <span id="year" class="current-year">2026</span> Bora Media Network. All rights reserved.</p>
+        <ul class="bm-mini"><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms-of-service">Terms of Service</a></li></ul>
       </div>
     </div>
-    <div class="f-bottom">
-      <p>© <span id="year" class="current-year"></span> Bora Media Network. All rights reserved.</p>
-      <ul class="f-links" style="display:flex;gap:16px;list-style:none">
-        <li><a href="/privacy-policy">Privacy Policy</a></li>
-        <li><a href="/terms-of-service">Terms of Service</a></li>
-      </ul>
-    </div>
-  </div>
-</footer>
+  </footer>
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
@@ -507,5 +470,6 @@
       year.textContent = new Date().getFullYear();
     });
   </script>
+  <script src="/assets/site-chrome.js?v=20261209" defer></script>
 </body>
 </html>

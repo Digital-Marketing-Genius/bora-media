@@ -161,51 +161,21 @@
     }
   </style>
   <link rel="stylesheet" href="/assets/blog-standard.css">
+  <link rel="stylesheet" href="/assets/site-chrome.css?v=20261209">
 </head>
 <body>
   <!-- GTM (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KS8JBDTG" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <!-- Header -->
-  <header>
-    <div class="container header-inner">
-      <a class="brand" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo"><span>Bora Media</span></a>
-      <nav aria-label="Primary">
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li class="has-dd">
-            <a href="/services">Services</a>
-            <div class="dropdown" role="menu">
-              <a href="/services/digital-advertising">Digital Advertising</a>
-              <a href="/services/websites-landing-pages">Websites &amp; Landing Pages</a>
-              <a href="/services/branding-design">Branding &amp; Design</a>
-              <a href="/services/marketing-automation">Marketing Automation</a>
-            </div>
-          </li>
-          <li><a href="/case-studies">Case Studies</a></li>
-          <li><a href="/resources">Resources</a></li>
-          <li><a href="/contact">Contact</a></li>
-        </ul>
-      </nav>
-      <button class="btn" onclick="location.href='/contact'">Book a Call</button>
-      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel">
-        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
-      </button>
+  <header id="bm-header">
+    <div class="bm-header-inner">
+      <a class="bm-brand" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+      <nav class="bm-nav" aria-label="Primary navigation"><ul><li><a href="/">Home</a></li><li class="bm-has-mega"><a class="bm-dd-toggle" href="/services" aria-haspopup="true">Services <svg class="bm-chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a><div class="bm-mega" aria-label="Services menu"><div class="bm-mega-inner"><div><h3><a href="/services/websites-landing-pages">Websites</a></h3><ul><li><a href="/services/web-design-development">Web Design &amp; Development</a></li><li><a href="/services/performance-websites">Performance Websites</a></li><li><a href="/services/landing-pages">Landing Pages</a></li><li><a href="/services/conversion-rate-optimization">Conversion-Rate Optimization</a></li></ul></div><div><h3><a href="/services/digital-advertising">Digital Advertising</a></h3><ul><li><a href="/services/google-ads">Google Ads</a></li><li><a href="/services/meta-ads">Meta Ads</a></li><li><a href="/services/linkedin-ads">LinkedIn Ads</a></li><li><a href="/services/search-engine-optimization">Search Engine Optimization</a></li><li><a href="/services/tracking-and-analytics">Tracking and Analytics</a></li></ul></div><div><h3><a href="/services#ai">AI Services</a></h3><ul><li><a href="/services/ai-agent-creation">AI Agent Creation</a></li><li><a href="/services/ai-automation">AI Automation</a></li><li><a href="/services/ai-discovery-engine">AI Discovery Engine</a></li></ul></div><div><h3><a href="/services#strategy">Strategy</a></h3><ul><li><a href="/services/digital-marketing-strategy">Digital Marketing Strategy</a></li><li><a href="/services/strategic-acquisition-mapping">Strategic Acquisition Mapping</a></li><li><a href="/services/consultancy">Consultancy</a></li></ul></div><div><h3><a href="/services/marketing-automation">Automation</a></h3><ul><li><a href="/services/email-sms-automation">Email &amp; SMS Automation</a></li><li><a href="/services/crm-implementation">CRM Implementation</a></li></ul></div><div><h3><a href="/services/branding-design">Creative</a></h3><ul><li><a href="/services/branding">Branding</a></li><li><a href="/services/graphic-design">Graphic Design</a></li><li><a href="/services/ad-creative">Ad Creative</a></li><li><a href="/services/sales-enablement-material">Sales Enablement Material</a></li></ul></div></div><div class="bm-mega-foot"><p>21 services across websites, advertising, AI, strategy, automation and creative.</p><a href="/services">View all services &rarr;</a></div></div></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/resources">Resources</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></nav>
+      <a class="bm-btn bm-header-cta" href="/contact">Book a Call</a>
+      <button class="bm-hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel"><span class="bm-bar"></span><span class="bm-bar"></span><span class="bm-bar"></span></button>
     </div>
-    <div class="container mobile-panel" id="mobilePanel">
-      <a href="/">Home</a>
-      <a href="/services">Services</a>
-      <div class="mobile-sub">
-        <a href="/services/digital-advertising">— Digital Advertising</a>
-        <a href="/services/websites-landing-pages">— Websites &amp; Landing Pages</a>
-        <a href="/services/branding-design">— Branding &amp; Design</a>
-        <a href="/services/marketing-automation">— Marketing Automation</a>
-      </div>
-      <a href="/case-studies">Case Studies</a>
-      <a href="/resources">Resources</a>
-      <a href="/contact">Contact</a>
-      <a class="btn alt" href="/contact" style="margin-top:6px">Schedule Your Free Consultation</a>
-    </div>
+    <div class="bm-mobile-panel" id="mobilePanel" aria-label="Mobile navigation"><a href="/">Home</a><details><summary>Services</summary><div class="bm-mobile-group"><a href="/services"><strong>All services</strong></a><h4>Websites</h4><a href="/services/web-design-development">Web Design &amp; Development</a><a href="/services/performance-websites">Performance Websites</a><a href="/services/landing-pages">Landing Pages</a><a href="/services/conversion-rate-optimization">Conversion-Rate Optimization</a><h4>Digital Advertising</h4><a href="/services/google-ads">Google Ads</a><a href="/services/meta-ads">Meta Ads</a><a href="/services/linkedin-ads">LinkedIn Ads</a><a href="/services/search-engine-optimization">Search Engine Optimization</a><a href="/services/tracking-and-analytics">Tracking and Analytics</a><h4>AI Services</h4><a href="/services/ai-agent-creation">AI Agent Creation</a><a href="/services/ai-automation">AI Automation</a><a href="/services/ai-discovery-engine">AI Discovery Engine</a><h4>Strategy</h4><a href="/services/digital-marketing-strategy">Digital Marketing Strategy</a><a href="/services/strategic-acquisition-mapping">Strategic Acquisition Mapping</a><a href="/services/consultancy">Consultancy</a><h4>Automation</h4><a href="/services/email-sms-automation">Email &amp; SMS Automation</a><a href="/services/crm-implementation">CRM Implementation</a><h4>Creative</h4><a href="/services/branding">Branding</a><a href="/services/graphic-design">Graphic Design</a><a href="/services/ad-creative">Ad Creative</a><a href="/services/sales-enablement-material">Sales Enablement Material</a></div></details><a href="/case-studies">Case Studies</a><a href="/resources">Resources</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a class="bm-btn" href="/contact">Book a Call</a></div>
   </header>
 
   <!-- Hero -->
@@ -235,13 +205,13 @@
       <h4>Table of Contents</h4>
       <nav>
         <a href="#overview" class="toc-link">What you’ll launch in 30 days</a>
-        <a href="#icp" class="toc-link">Step 1 — Nail the ICP & TAM</a>
-        <a href="#data" class="toc-link">Step 2 — Build clean target lists</a>
-        <a href="#offers" class="toc-link">Step 3 — Offers that earn attention</a>
-        <a href="#creative" class="toc-link">Step 4 — Creative & formats</a>
-        <a href="#setup" class="toc-link">Step 5 — Campaign setup on LinkedIn</a>
-        <a href="#sequence" class="toc-link">Step 6 — Sequencing & routing</a>
-        <a href="#measure" class="toc-link">Step 7 — Measure what matters</a>
+        <a href="#icp" class="toc-link">Step 1: Nail the ICP & TAM</a>
+        <a href="#data" class="toc-link">Step 2: Build clean target lists</a>
+        <a href="#offers" class="toc-link">Step 3: Offers that earn attention</a>
+        <a href="#creative" class="toc-link">Step 4: Creative & formats</a>
+        <a href="#setup" class="toc-link">Step 5: Campaign setup on LinkedIn</a>
+        <a href="#sequence" class="toc-link">Step 6: Sequencing & routing</a>
+        <a href="#measure" class="toc-link">Step 7: Measure what matters</a>
         <a href="#plan" class="toc-link">30-Day plan & checklist</a>
         <a href="#pitfalls" class="toc-link">Common pitfalls to avoid</a>
         <a href="#wrap" class="toc-link">To sum up</a>
@@ -261,10 +231,10 @@
       <meta itemprop="dateModified" content="2025-09-18"/>
       <meta itemprop="image" content="https://www.boramedianetwork.com/images/og/linkedin-abm-playbook.jpg"/>
 
-      <p id="overview"><strong>Here’s the plan:</strong> in 30 days, you’ll define a crisp ICP, build a clean account and contact list, launch sequenced LinkedIn programs (awareness → problem/solution → offer), and connect engagement to meetings—not just clicks. This playbook is tactical, forgiving, and built for speed.</p>
-      <p>ABM on LinkedIn works because you can aim creative at the exact buying committee, then watch buying signals (video views, lead form opens, site visits) to route high-intent accounts to sales at the right time. No spray-and-pray, no mystery clicks—just momentum.</p>
+      <p id="overview"><strong>Here’s the plan:</strong> in 30 days, you’ll define a crisp ICP, build a clean account and contact list, launch sequenced LinkedIn programs (awareness → problem/solution → offer), and connect engagement to meetings, not just clicks. This playbook is tactical, forgiving, and built for speed.</p>
+      <p>ABM on LinkedIn works because you can aim creative at the exact buying committee, then watch buying signals (video views, lead form opens, site visits) to route high-intent accounts to sales at the right time. No spray-and-pray, no mystery clicks. Just momentum.</p>
 
-      <h2 id="icp">Step 1 — Nail the ICP & TAM (Day 1–3)</h2>
+      <h2 id="icp">Step 1: Nail the ICP & TAM (Day 1–3)</h2>
       <p>Your ICP is a filter, not a vibe. Write it like a checklist the intern could follow and still build a world-class list:</p>
       <ul>
         <li><strong>Firmographics:</strong> industry (NAICS), company size (employees & revenue), geo, funding stage.</li>
@@ -274,7 +244,7 @@
       </ul>
       <div class="protip"><strong>Pro tip:</strong> Make two tiers. <span class="k">Tier 1</span> = high ACV + sales capacity for outreach; <span class="k">Tier 2</span> = broader awareness & retargeting pool.</div>
 
-      <h2 id="data">Step 2 — Build clean target lists (Day 3–6)</h2>
+      <h2 id="data">Step 2: Build clean target lists (Day 3–6)</h2>
       <p>Start with accounts; add people later. Source from CRM, data vendors, and LinkedIn’s own company filters. Then enrich and de-dupe so every account has a domain, size, industry, and region you can target reliably.</p>
       <ul>
         <li><strong>Account list →</strong> CSV with <span class="k">company name</span>, <span class="k">domain</span>, <span class="k">industry</span>, <span class="k">size</span>, <span class="k">country</span>, <span class="k">tier</span>.</li>
@@ -291,17 +261,17 @@
         </ul>
       </div>
 
-      <h2 id="offers">Step 3 — Offers that earn attention (Day 5–9)</h2>
+      <h2 id="offers">Step 3: Offers that earn attention (Day 5–9)</h2>
       <p>Leads don’t come from “Schedule a demo” alone. Build a ladder of value: light touches to earn attention, proof to build belief, then a relevant CTA. Ship at least one in each lane:</p>
       <ul>
-        <li><strong>Stage 1: Problem awareness</strong> — “The 7 silent budget leaks in B2B paid social.”</li>
-        <li><strong>Stage 2: Solution framing</strong> — “ABM sequencing templates for LinkedIn (copy/paste).”</li>
-        <li><strong>Stage 3: Proof</strong> — “How ACME’s pipeline grew 37% in 90 days (playbook).”</li>
-        <li><strong>Stage 4: Action</strong> — “Free audit,” “Pick a time,” “Benchmarks for your industry.”</li>
+        <li><strong>Stage 1: Problem awareness</strong>: “The 7 silent budget leaks in B2B paid social.”</li>
+        <li><strong>Stage 2: Solution framing</strong>: “ABM sequencing templates for LinkedIn (copy/paste).”</li>
+        <li><strong>Stage 3: Proof</strong>: “How ACME’s pipeline grew 37% in 90 days (playbook).”</li>
+        <li><strong>Stage 4: Action</strong>: “Free audit,” “Pick a time,” “Benchmarks for your industry.”</li>
       </ul>
       <div class="protip"><strong>Pro tip:</strong> Use <span class="k">progressive profiling</span>. Lead Gen Form #1 = email + role. Later forms unlock richer content and ask for 1–2 new fields max.</div>
 
-      <h2 id="creative">Step 4 — Creative & formats that punch (Day 7–12)</h2>
+      <h2 id="creative">Step 4: Creative & formats that punch (Day 7–12)</h2>
       <p>Design for the scroll. Your buyer thumbs through during meetings and commute windows. Win attention in 1–2 seconds, then deliver a payoff fast.</p>
       <ul>
         <li><strong>Single Image Ads:</strong> bold headline (benefit), short body (proof), CTA aligned to the stage.</li>
@@ -315,30 +285,30 @@
         <ul>
           <li><em>Value-first:</em> “Cut non-converting spend by 22% in 30 days.”</li>
           <li><em>Specific next step:</em> “Pick a time → see your ABM gaps.”</li>
-          <li><em>Risk reversal:</em> “Free audit — no obligations.”</li>
+          <li><em>Risk reversal:</em> “Free audit, no obligations.”</li>
         </ul>
       </div>
 
-      <h2 id="setup">Step 5 — Campaign setup on LinkedIn (Day 10–15)</h2>
+      <h2 id="setup">Step 5: Campaign setup on LinkedIn (Day 10–15)</h2>
       <p>Create three campaign groups to mirror the buyer journey. Keep budgets separated so Stage 1 doesn’t starve Stage 3.</p>
       <ul>
-        <li><strong>CG-01 Awareness</strong> — Objective: <em>Engagement</em> or <em>Video views</em>. Audiences: company list + role/seniority. Assets: video, carousels.</li>
-        <li><strong>CG-02 Consideration</strong> — Objective: <em>Website visits</em> or <em>Lead gen</em>. Audiences: engagers (video 50%+, doc opens) + site visitors.</li>
-        <li><strong>CG-03 Conversion</strong> — Objective: <em>Lead gen</em>. Audiences: high-intent retargeting (form openers, pricing page viewers). Offer: audit or consultation.</li>
+        <li><strong>CG-01 Awareness</strong>: Objective: <em>Engagement</em> or <em>Video views</em>. Audiences: company list + role/seniority. Assets: video, carousels.</li>
+        <li><strong>CG-02 Consideration</strong>: Objective: <em>Website visits</em> or <em>Lead gen</em>. Audiences: engagers (video 50%+, doc opens) + site visitors.</li>
+        <li><strong>CG-03 Conversion</strong>: Objective: <em>Lead gen</em>. Audiences: high-intent retargeting (form openers, pricing page viewers). Offer: audit or consultation.</li>
       </ul>
       <p><strong>Bidding & budgets:</strong> start with automated bidding; set daily budgets at the group level (e.g., 50% / 35% / 15% across the three stages). Name everything with consistent tokens (e.g., <span class="k">NA_Tier1_Awareness_Video_EN_Auto</span>).</p>
 
-      <h2 id="sequence">Step 6 — Sequencing, routing & sales motion (Day 12–20)</h2>
+      <h2 id="sequence">Step 6: Sequencing, routing & sales motion (Day 12–20)</h2>
       <p>ABM shines when ads, website, and sales act like one brain. Build lightweight automation to push the right accounts to reps at the right time.</p>
       <ul>
         <li><strong>Retargeting ladders:</strong> Video 50% viewers → see Carousel “How we fix X.” Doc openers → see “Book a free audit.”</li>
         <li><strong>Signals → CRM:</strong> Lead Gen submissions, pricing page views, multiple high-intent page hits = push to CRM with UTM and campaign names intact.</li>
         <li><strong>Sales alerts:</strong> Create Slack/Email alerts for Tier 1 accounts hitting intent thresholds (e.g., 2+ high-intent events in 7 days).</li>
-        <li><strong>Warm outreach:</strong> SDRs send a <em>value-first</em> note: “Noticed your team viewed our ABM sequencing template—want the version for SaaS?”</li>
+        <li><strong>Warm outreach:</strong> SDRs send a <em>value-first</em> note: “Noticed your team viewed our ABM sequencing template. Want the version for SaaS?”</li>
       </ul>
       <div class="protip"><strong>Pro tip:</strong> Use <span class="k">doc ads</span> to pre-qualify interest. People don’t open a 6-page template by accident.</div>
 
-      <h2 id="measure">Step 7 — Measure what matters (Day 18–30)</h2>
+      <h2 id="measure">Step 7: Measure what matters (Day 18–30)</h2>
       <p>Optimize to revenue signals, not vanity metrics. Build a dashboard that connects ad engagement to pipeline movement.</p>
       <ul>
         <li><strong>Lead layer:</strong> Lead Gen volume, CPL, form open rate, quality (role/seniority match).</li>
@@ -390,7 +360,7 @@
       </div>
       <div class="promo">
         <h4>Want a LinkedIn ABM launch sprint?</h4>
-        <p>We’ll define your ICP tiers, build audiences, and ship sequenced creative—then connect intent to meetings.</p>
+        <p>We’ll define your ICP tiers, build audiences, and ship sequenced creative, then connect intent to meetings.</p>
         <button class="btn" onclick="location.href='/contact'">Book a Strategy Call</button>
       </div>
     </aside>
@@ -424,63 +394,27 @@
   <section class="final">
     <div class="container">
       <h2>Ready to turn key accounts into pipeline?</h2>
-      <p>We’ll stand up your LinkedIn ABM program—ICP, lists, creative, and routing—in one focused sprint.</p>
+      <p>We’ll stand up your LinkedIn ABM program: ICP, lists, creative, and routing, in one focused sprint.</p>
       <a class="btn" href="/contact">Schedule Your Free Consultation</a>
     </div>
   </section>
 
   <!-- Footer (consistent) -->
-  <footer>
-    <div class="container">
-      <div class="f-cols">
-        <div>
-          <a class="footer-logo" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo"><strong>Bora Media</strong></a>
-          <p style="margin-top:8px;color:rgba(6,26,56,.8)">Data-driven marketing that delivers measurable growth.</p>
-          <div class="social" aria-label="Social media" style="display:flex;gap:12px;margin-top:14px;flex-wrap:wrap">
-            <a href="https://www.youtube.com/@BoraMediaAgency" target="_blank" rel="noopener noreferrer" aria-label="YouTube" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M23 12s0-3-1-4a3 3 0 0 0-2-2C18 5 12 5 12 5s-6 0-8 1a3 3 0 0 0-2 2C1 9 1 12 1 12s0 3 1 4a3 3 0 0 0 2 2c2 1 8 1 8 1s6 0 8-1a3 3 0 0 0 2-2c1-1 1-4 1-4ZM10 8l6 4-6 4V8Z" fill="currentColor"/></svg></a>
-            <a href="https://www.linkedin.com/company/bora-media-network/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 8h2.9v13H3V8Zm6 0h2.8v1.8h.1c.4-.8 1.5-2 3.4-2 3.6 0 4.3 2.3 4.3 5.2V21H17V14.7c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V8Z" fill="currentColor"/></svg></a>
-            <a href="https://www.instagram.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M16 2H8A6 6 0 0 0 2 8v8a6 6 0 0 0 6 6h8a6 6 0 0 0 6-6V8a6 6 0 0 0-6-6Zm4 14a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4Zm-8 1.5A4.5 4.5 0 1 0 7.5 13 4.51 4.51 0 0 0 12 17.5Zm5-9.9a1.1 1.1 0 1 0-1.1-1.1 1.1 1.1 0 0 0 1.1 1.1Z" fill="currentColor"/></svg></a>
-            <a href="https://www.facebook.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.2l.8-3H14V9Z" fill="currentColor"/></svg></a>
-          </div>
+  <footer id="bm-footer">
+    <div class="bm-container">
+      <div class="bm-f-cols">
+        <div class="bm-f-col">
+          <a class="bm-footer-logo" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+          <p>Data-driven marketing that delivers measurable growth.</p>
+          <div class="bm-social" aria-label="Social media"><a href="https://www.youtube.com/@BoraMediaAgency" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M23 12s0-3-1-4a3 3 0 0 0-2-2C18 5 12 5 12 5s-6 0-8 1a3 3 0 0 0-2 2C1 9 1 12 1 12s0 3 1 4a3 3 0 0 0 2 2c2 1 8 1 8 1s6 0 8-1a3 3 0 0 0 2-2c1-1 1-4 1-4ZM10 8l6 4-6 4V8Z" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/bora-media-network/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 8h2.9v13H3V8Zm6 0h2.8v1.8h.1c.4-.8 1.5-2 3.4-2 3.6 0 4.3 2.3 4.3 5.2V21H17V14.7c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V8Z" fill="currentColor"/></svg></a><a href="https://www.instagram.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 2H8A6 6 0 0 0 2 8v8a6 6 0 0 0 6 6h8a6 6 0 0 0 6-6V8a6 6 0 0 0-6-6Zm4 14a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4Zm-8 1.5A4.5 4.5 0 1 0 7.5 13 4.51 4.51 0 0 0 12 17.5Zm5-9.9a1.1 1.1 0 1 0-1.1-1.1 1.1 1.1 0 0 0 1.1 1.1Z" fill="currentColor"/></svg></a><a href="https://www.facebook.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.2l.8-3H14V9Z" fill="currentColor"/></svg></a></div>
         </div>
-        <div>
-          <h4>Services</h4>
-          <ul class="f-links">
-            <li><a href="/services/digital-advertising">Digital Advertising</a></li>
-            <li><a href="/services/websites-landing-pages">Websites &amp; Landing Pages</a></li>
-            <li><a href="/services/branding-design">Branding &amp; Design</a></li>
-            <li><a href="/services/marketing-automation">Marketing Automation</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Company</h4>
-          <ul class="f-links">
-            <li><a href="/about">About Us</a></li>
-            <li><a href="/case-studies">Case Studies</a></li>
-            <li><a href="/careers">Careers</a></li>
-            <li><a href="/contact">Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Categories</h4>
-          <ul class="f-links">
-            <li><a href="/blog">ABM</a></li>
-            <li><a href="/blog">LinkedIn Ads</a></li>
-            <li><a href="/blog">Copywriting</a></li>
-            <li><a href="/blog">Google Ads</a></li>
-            <li><a href="/blog">Branding</a></li>
-            <li><a href="/blog">Meta Ads</a></li>
-            <li><a href="/blog">Google Analytics</a></li>
-            <li><a href="/blog">Google Tag Manager</a></li>
-          </ul>
-        </div>
+        <div class="bm-f-col"><h4>Services</h4><ul class="bm-f-links"><li><a href="/services/websites-landing-pages">Websites</a></li><li><a href="/services/digital-advertising">Digital Advertising</a></li><li><a href="/services#ai">AI Services</a></li><li><a href="/services#strategy">Strategy</a></li><li><a href="/services/marketing-automation">Automation</a></li><li><a href="/services/branding-design">Creative</a></li><li><a href="/services">All Services</a></li></ul></div>
+        <div class="bm-f-col"><h4>Company</h4><ul class="bm-f-links"><li><a href="/about">About Us</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/careers">Careers</a></li><li><a href="/contact">Contact</a></li></ul></div>
+        <div class="bm-f-col"><h4>Resources</h4><ul class="bm-f-links"><li><a href="/blog">Blog</a></li><li><a href="/guides">Guides</a></li><li><a href="/webinars">Webinars</a></li><li><a href="/resource/marketing-budget-calculator">Budget Calculator</a></li><li><a href="/faq">FAQ</a></li></ul></div>
       </div>
-      <div class="f-bottom">
-        <p>© <span id="year" class="current-year"></span> Bora Media Network. All rights reserved.</p>
-        <ul class="f-links" style="display:flex;gap:16px;list-style:none">
-          <li><a href="/privacy-policy">Privacy Policy</a></li>
-          <li><a href="/terms-of-service">Terms of Service</a></li>
-        </ul>
+      <div class="bm-f-bottom">
+        <p>&copy; <span id="year" class="current-year">2026</span> Bora Media Network. All rights reserved.</p>
+        <ul class="bm-mini"><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms-of-service">Terms of Service</a></li></ul>
       </div>
     </div>
   </footer>
@@ -543,5 +477,6 @@
       year.textContent = new Date().getFullYear();
     });
   </script>
+  <script src="/assets/site-chrome.js?v=20261209" defer></script>
 </body>
 </html>

@@ -164,6 +164,7 @@
       .f-cols{grid-template-columns:1fr}
     }
   </style>
+  <link rel="stylesheet" href="/assets/site-chrome.css?v=20261209">
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -171,45 +172,14 @@
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <!-- Header -->
-  <header>
-    <div class="container header-inner">
-      <a class="brand" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo"><span>Bora Media</span></a>
-      <nav aria-label="Primary navigation">
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li class="has-dd">
-            <a href="/services">Services <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
-            <div class="dropdown" role="menu" aria-label="Services submenu">
-              <a href="/services/digital-advertising">Digital Advertising</a>
-              <a href="/services/websites-landing-pages">Websites &amp; Landing Pages</a>
-              <a href="/services/branding-design">Branding &amp; Design</a>
-              <a href="/services/marketing-automation">Marketing Automation</a>
-            </div>
-          </li>
-          <li><a href="/case-studies" aria-current="page">Case Studies</a></li>
-          <li><a href="/resources">Resources</a></li>
-          <li><a href="/contact">Contact</a></li>
-        </ul>
-      </nav>
-      <button class="btn" onclick="location.href='/contact'">Book a Call</button>
-      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel">
-        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
-      </button>
+  <header id="bm-header">
+    <div class="bm-header-inner">
+      <a class="bm-brand" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+      <nav class="bm-nav" aria-label="Primary navigation"><ul><li><a href="/">Home</a></li><li class="bm-has-mega"><a class="bm-dd-toggle" href="/services" aria-haspopup="true">Services <svg class="bm-chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a><div class="bm-mega" aria-label="Services menu"><div class="bm-mega-inner"><div><h3><a href="/services/websites-landing-pages">Websites</a></h3><ul><li><a href="/services/web-design-development">Web Design &amp; Development</a></li><li><a href="/services/performance-websites">Performance Websites</a></li><li><a href="/services/landing-pages">Landing Pages</a></li><li><a href="/services/conversion-rate-optimization">Conversion-Rate Optimization</a></li></ul></div><div><h3><a href="/services/digital-advertising">Digital Advertising</a></h3><ul><li><a href="/services/google-ads">Google Ads</a></li><li><a href="/services/meta-ads">Meta Ads</a></li><li><a href="/services/linkedin-ads">LinkedIn Ads</a></li><li><a href="/services/search-engine-optimization">Search Engine Optimization</a></li><li><a href="/services/tracking-and-analytics">Tracking and Analytics</a></li></ul></div><div><h3><a href="/services#ai">AI Services</a></h3><ul><li><a href="/services/ai-agent-creation">AI Agent Creation</a></li><li><a href="/services/ai-automation">AI Automation</a></li><li><a href="/services/ai-discovery-engine">AI Discovery Engine</a></li></ul></div><div><h3><a href="/services#strategy">Strategy</a></h3><ul><li><a href="/services/digital-marketing-strategy">Digital Marketing Strategy</a></li><li><a href="/services/strategic-acquisition-mapping">Strategic Acquisition Mapping</a></li><li><a href="/services/consultancy">Consultancy</a></li></ul></div><div><h3><a href="/services/marketing-automation">Automation</a></h3><ul><li><a href="/services/email-sms-automation">Email &amp; SMS Automation</a></li><li><a href="/services/crm-implementation">CRM Implementation</a></li></ul></div><div><h3><a href="/services/branding-design">Creative</a></h3><ul><li><a href="/services/branding">Branding</a></li><li><a href="/services/graphic-design">Graphic Design</a></li><li><a href="/services/ad-creative">Ad Creative</a></li><li><a href="/services/sales-enablement-material">Sales Enablement Material</a></li></ul></div></div><div class="bm-mega-foot"><p>21 services across websites, advertising, AI, strategy, automation and creative.</p><a href="/services">View all services &rarr;</a></div></div></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/resources">Resources</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></nav>
+      <a class="bm-btn bm-header-cta" href="/contact">Book a Call</a>
+      <button class="bm-hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel"><span class="bm-bar"></span><span class="bm-bar"></span><span class="bm-bar"></span></button>
     </div>
-    <div class="container mobile-panel" id="mobilePanel" aria-label="Mobile navigation">
-      <a href="/">Home</a>
-      <a href="/services">Services</a>
-      <div class="mobile-sub">
-        <a href="/services/digital-advertising">— Digital Advertising</a>
-        <a href="/services/websites-landing-pages">— Websites &amp; Landing Pages</a>
-        <a href="/services/branding-design">— Branding &amp; Design</a>
-        <a href="/services/marketing-automation">— Marketing Automation</a>
-      </div>
-      <a href="/case-studies" aria-current="page">Case Studies</a>
-      <a href="/resources">Resources</a>
-      <a href="/contact">Contact</a>
-      <a class="btn alt" href="/contact" style="margin-top:6px">Schedule Your Free Consultation</a>
-    </div>
+    <div class="bm-mobile-panel" id="mobilePanel" aria-label="Mobile navigation"><a href="/">Home</a><details><summary>Services</summary><div class="bm-mobile-group"><a href="/services"><strong>All services</strong></a><h4>Websites</h4><a href="/services/web-design-development">Web Design &amp; Development</a><a href="/services/performance-websites">Performance Websites</a><a href="/services/landing-pages">Landing Pages</a><a href="/services/conversion-rate-optimization">Conversion-Rate Optimization</a><h4>Digital Advertising</h4><a href="/services/google-ads">Google Ads</a><a href="/services/meta-ads">Meta Ads</a><a href="/services/linkedin-ads">LinkedIn Ads</a><a href="/services/search-engine-optimization">Search Engine Optimization</a><a href="/services/tracking-and-analytics">Tracking and Analytics</a><h4>AI Services</h4><a href="/services/ai-agent-creation">AI Agent Creation</a><a href="/services/ai-automation">AI Automation</a><a href="/services/ai-discovery-engine">AI Discovery Engine</a><h4>Strategy</h4><a href="/services/digital-marketing-strategy">Digital Marketing Strategy</a><a href="/services/strategic-acquisition-mapping">Strategic Acquisition Mapping</a><a href="/services/consultancy">Consultancy</a><h4>Automation</h4><a href="/services/email-sms-automation">Email &amp; SMS Automation</a><a href="/services/crm-implementation">CRM Implementation</a><h4>Creative</h4><a href="/services/branding">Branding</a><a href="/services/graphic-design">Graphic Design</a><a href="/services/ad-creative">Ad Creative</a><a href="/services/sales-enablement-material">Sales Enablement Material</a></div></details><a href="/case-studies">Case Studies</a><a href="/resources">Resources</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a class="bm-btn" href="/contact">Book a Call</a></div>
   </header>
 
   <!-- HERO -->
@@ -254,7 +224,7 @@
         <ul class="bullets">
           <li>
             <svg viewBox="0 0 24 24"><path d="M4 12h16M4 6h16M4 18h16" stroke="currentColor" stroke-width="2"/></svg>
-            <span>Traffic was growing, but demo volume and sales outcomes were flat—creative and landing pages were misaligned with buyer pains.</span>
+            <span>Traffic was growing, but demo volume and sales outcomes were flat: creative and landing pages were misaligned with buyer pains.</span>
           </li>
           <li>
             <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2"/></svg>
@@ -262,7 +232,7 @@
           </li>
           <li>
             <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
-            <span>Slow pages (LCP > 4s) and weak proof blocked conversions—especially on mobile.</span>
+            <span>Slow pages (LCP > 4s) and weak proof blocked conversions, especially on mobile.</span>
           </li>
         </ul>
       </article>
@@ -284,7 +254,7 @@
         <h3>Strategy</h3>
         <ul class="bullets">
           <li><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="2"/></svg>Positioning shift to outcomes + proof (“risk removed”), with tighter offers by funnel stage.</li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 4h16v10H4z" stroke="currentColor" stroke-width="2" fill="none"/></svg>New design system for ads & pages—consistent visuals, motion language, and trust cues.</li>
+          <li><svg viewBox="0 0 24 24"><path d="M4 4h16v10H4z" stroke="currentColor" stroke-width="2" fill="none"/></svg>New design system for ads & pages: consistent visuals, motion language, and trust cues.</li>
           <li><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2"/></svg>Measurement rework (UTMs, GTM, offline conversions) with SQL-level attribution.</li>
         </ul>
       </article>
@@ -311,7 +281,7 @@
           <img class="reveal" src="/images/case-northpeak-dash.jpg" alt="Attribution dashboard connecting ads to SQLs and revenue">
         </div>
       </div>
-      <p class="center-note reveal" style="margin-top:14px">Assets shown are representative—final delivery included editable templates and component libraries.</p>
+      <p class="center-note reveal" style="margin-top:14px">Assets shown are representative. Final delivery included editable templates and component libraries.</p>
     </div>
   </section>
 
@@ -319,8 +289,8 @@
   <section class="section">
     <div class="container">
       <blockquote class="reveal">
-        “The difference wasn’t just more leads—it was qualified pipeline. Creative, pages, and routing finally worked together, and we could prove it.”
-        <footer>— VP Growth, Professional Services Client</footer>
+        “The difference wasn’t just more leads; it was qualified pipeline. Creative, pages, and routing finally worked together, and we could prove it.”
+        <footer>VP Growth, Professional Services Client</footer>
       </blockquote>
       <div class="cta-row" style="margin-top:18px;display:flex;justify-content:center">
         <a class="btn aqua" href="/contact">Schedule Your Free Consultation</a>
@@ -353,11 +323,11 @@
         </div>
         <div class="faq-item reveal">
           <div class="faq-q"><span>What made the biggest difference?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2"/></svg></div>
-          <div class="faq-a"><p>Tight message/page match and clean routing—so more of the right people saw the right proof and hit a fast path to sales.</p></div>
+          <div class="faq-a"><p>Tight message/page match and clean routing, so more of the right people saw the right proof and hit a fast path to sales.</p></div>
         </div>
         <div class="faq-item reveal">
           <div class="faq-q"><span>Could this work in our industry?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2"/></svg></div>
-          <div class="faq-a"><p>Yes. We adapt the same approach—insights → message → creative → page → measurement—to SaaS, services, e-commerce, and healthcare.</p></div>
+          <div class="faq-a"><p>Yes. We adapt the same approach (insights → message → creative → page → measurement) to SaaS, services, e-commerce, and healthcare.</p></div>
         </div>
       </div>
       <div class="cta-row" style="margin-top:18px;display:flex;justify-content:center">
@@ -370,59 +340,27 @@
   <section class="final">
     <div class="container">
       <h2 class="reveal">Ready to write your case study next?</h2>
-      <p class="reveal">Let’s align your message, creative, pages, and measurement—then scale what proves ROI.</p>
+      <p class="reveal">Let’s align your message, creative, pages, and measurement, then scale what proves ROI.</p>
       <a class="btn reveal" href="/contact">Schedule Your Free Consultation</a>
     </div>
   </section>
 
   <!-- Footer (consistent) -->
-  <footer>
-    <div class="container">
-      <div class="f-cols">
-        <div class="f-col">
-          <a class="footer-logo" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo"><strong>Bora Media</strong></a>
-          <p style="margin-top:8px;color:rgba(6,26,56,.8)">Data-driven marketing that delivers measurable growth.</p>
-          <div class="social" aria-label="Social media" style="display:flex;gap:12px;margin-top:14px;flex-wrap:wrap">
-            <a href="https://www.youtube.com/@BoraMediaAgency" target="_blank" rel="noopener noreferrer" aria-label="YouTube" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M23 12s0-3-1-4a3 3 0 0 0-2-2C18 5 12 5 12 5s-6 0-8 1a3 3 0 0 0-2 2C1 9 1 12 1 12s0 3 1 4a3 3 0 0 0 2 2c2 1 8 1 8 1s6 0 8-1a3 3 0 0 0 2-2c1-1 1-4 1-4ZM10 8l6 4-6 4V8Z" fill="currentColor"/></svg></a>
-            <a href="https://www.linkedin.com/company/bora-media-network/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 8h2.9v13H3V8Zm6 0h2.8v1.8h.1c.4-.8 1.5-2 3.4-2 3.6 0 4.3 2.3 4.3 5.2V21H17V14.7c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V8Z" fill="currentColor"/></svg></a>
-            <a href="https://www.instagram.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M16 2H8A6 6 0 0 0 2 8v8a6 6 0 0 0 6 6h8a6 6 0 0 0 6-6V8a6 6 0 0 0-6-6Zm4 14a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4Zm-8 1.5A4.5 4.5 0 1 0 7.5 13 4.51 4.51 0 0 0 12 17.5Zm5-9.9a1.1 1.1 0 1 0-1.1-1.1 1.1 1.1 0 0 0 1.1 1.1Z" fill="currentColor"/></svg></a>
-            <a href="https://www.facebook.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" style="width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12)"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.2l.8-3H14V9Z" fill="currentColor"/></svg></a>
-          </div>
+  <footer id="bm-footer">
+    <div class="bm-container">
+      <div class="bm-f-cols">
+        <div class="bm-f-col">
+          <a class="bm-footer-logo" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+          <p>Data-driven marketing that delivers measurable growth.</p>
+          <div class="bm-social" aria-label="Social media"><a href="https://www.youtube.com/@BoraMediaAgency" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M23 12s0-3-1-4a3 3 0 0 0-2-2C18 5 12 5 12 5s-6 0-8 1a3 3 0 0 0-2 2C1 9 1 12 1 12s0 3 1 4a3 3 0 0 0 2 2c2 1 8 1 8 1s6 0 8-1a3 3 0 0 0 2-2c1-1 1-4 1-4ZM10 8l6 4-6 4V8Z" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/bora-media-network/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 8h2.9v13H3V8Zm6 0h2.8v1.8h.1c.4-.8 1.5-2 3.4-2 3.6 0 4.3 2.3 4.3 5.2V21H17V14.7c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V8Z" fill="currentColor"/></svg></a><a href="https://www.instagram.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 2H8A6 6 0 0 0 2 8v8a6 6 0 0 0 6 6h8a6 6 0 0 0 6-6V8a6 6 0 0 0-6-6Zm4 14a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4Zm-8 1.5A4.5 4.5 0 1 0 7.5 13 4.51 4.51 0 0 0 12 17.5Zm5-9.9a1.1 1.1 0 1 0-1.1-1.1 1.1 1.1 0 0 0 1.1 1.1Z" fill="currentColor"/></svg></a><a href="https://www.facebook.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.2l.8-3H14V9Z" fill="currentColor"/></svg></a></div>
         </div>
-        <div class="f-col">
-          <h4>Services</h4>
-          <ul class="f-links">
-            <li><a href="/services/digital-advertising">Digital Advertising</a></li>
-            <li><a href="/services/websites-landing-pages">Websites &amp; Landing Pages</a></li>
-            <li><a href="/services/branding-design">Branding &amp; Design</a></li>
-            <li><a href="/services/marketing-automation">Marketing Automation</a></li>
-          </ul>
-        </div>
-        <div class="f-col">
-          <h4>Company</h4>
-          <ul class="f-links">
-            <li><a href="/about">About Us</a></li>
-            <li><a href="/case-studies" aria-current="page">Case Studies</a></li>
-            <li><a href="/careers">Careers</a></li>
-            <li><a href="/contact">Contact</a></li>
-          </ul>
-        </div>
-        <div class="f-col">
-          <h4>Resources</h4>
-          <ul class="f-links">
-            <li><a href="/blog">Blog</a></li>
-            <li><a href="/guides">Guides</a></li>
-            <li><a href="/webinars">Webinars</a></li>
-            <li><a href="/faq">FAQ</a></li>
-          </ul>
-        </div>
+        <div class="bm-f-col"><h4>Services</h4><ul class="bm-f-links"><li><a href="/services/websites-landing-pages">Websites</a></li><li><a href="/services/digital-advertising">Digital Advertising</a></li><li><a href="/services#ai">AI Services</a></li><li><a href="/services#strategy">Strategy</a></li><li><a href="/services/marketing-automation">Automation</a></li><li><a href="/services/branding-design">Creative</a></li><li><a href="/services">All Services</a></li></ul></div>
+        <div class="bm-f-col"><h4>Company</h4><ul class="bm-f-links"><li><a href="/about">About Us</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/careers">Careers</a></li><li><a href="/contact">Contact</a></li></ul></div>
+        <div class="bm-f-col"><h4>Resources</h4><ul class="bm-f-links"><li><a href="/blog">Blog</a></li><li><a href="/guides">Guides</a></li><li><a href="/webinars">Webinars</a></li><li><a href="/resource/marketing-budget-calculator">Budget Calculator</a></li><li><a href="/faq">FAQ</a></li></ul></div>
       </div>
-      <div class="f-bottom">
-        <p>© <span id="year" class="current-year"></span> Bora Media Network. All rights reserved.</p>
-        <ul class="mini">
-          <li><a href="/privacy-policy">Privacy Policy</a></li>
-          <li><a href="/terms-of-service">Terms of Service</a></li>
-        </ul>
+      <div class="bm-f-bottom">
+        <p>&copy; <span id="year" class="current-year">2026</span> Bora Media Network. All rights reserved.</p>
+        <ul class="bm-mini"><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms-of-service">Terms of Service</a></li></ul>
       </div>
     </div>
   </footer>
@@ -493,5 +431,6 @@
       year.textContent = new Date().getFullYear();
     });
   </script>
+  <script src="/assets/site-chrome.js?v=20261209" defer></script>
 </body>
 </html>

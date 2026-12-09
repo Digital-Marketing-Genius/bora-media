@@ -1,6 +1,6 @@
 # Bora Media Network
 
-> Bora Media Network — performance-first marketing. We run ROI-first ads, build conversion-focused websites & landing pages, craft distinctive branding, and implement marketing automation.
+> Bora Media Network: performance-first marketing. We run ROI-first ads, build conversion-focused websites & landing pages, craft distinctive branding, and implement marketing automation.
 
 ## Skip to main content
 [Skip to main content](https://boramedianetwork.com#main)
@@ -9,7 +9,28 @@
 [Bora Media](https://boramedianetwork.com/)
 
 ## Services
-[Services](https://boramedianetwork.com/services)
+[All Services](https://boramedianetwork.com/services): 21 services across websites, digital advertising, AI, strategy, automation and creative.
+- [Web Design & Development](https://boramedianetwork.com/services/web-design-development): Custom websites designed to win trust, load fast and turn visitors into qualified leads.
+- [Performance Websites](https://boramedianetwork.com/services/performance-websites): Modular, fast-loading websites that keep improving after launch through ongoing testing and optimization.
+- [Landing Pages](https://boramedianetwork.com/services/landing-pages): Campaign-specific pages that match the ad, answer objections and turn paid clicks into leads and sales.
+- [Conversion-Rate Optimization](https://boramedianetwork.com/services/conversion-rate-optimization): Research, testing and targeted changes that turn more of your existing traffic into leads and revenue.
+- [Google Ads](https://boramedianetwork.com/services/google-ads): Search, Performance Max, Shopping and YouTube campaigns that reach buyers at every stage of intent.
+- [Meta Ads](https://boramedianetwork.com/services/meta-ads): Facebook and Instagram campaigns that build awareness, nurture interest and drive measurable conversions.
+- [LinkedIn Ads](https://boramedianetwork.com/services/linkedin-ads): B2B campaigns that reach decision-makers by job title, company and industry with authority-building content.
+- [Search Engine Optimization](https://boramedianetwork.com/services/search-engine-optimization): Technical, on-page and content SEO that builds authority and earns qualified organic traffic that compounds.
+- [Tracking and Analytics](https://boramedianetwork.com/services/tracking-and-analytics): GA4, tag management, attribution and dashboards that show exactly what is driving leads and revenue.
+- [AI Agent Creation](https://boramedianetwork.com/services/ai-agent-creation): Custom AI agents that answer customers around the clock, qualify leads and book appointments for your team.
+- [AI Automation](https://boramedianetwork.com/services/ai-automation): AI-powered workflows that remove repetitive tasks across marketing, sales and operations.
+- [AI Discovery Engine](https://boramedianetwork.com/services/ai-discovery-engine): Make your brand visible and recommended in ChatGPT, Gemini, Perplexity and Google AI Overviews.
+- [Digital Marketing Strategy](https://boramedianetwork.com/services/digital-marketing-strategy): A clear, data-backed plan that aligns channels, budget and messaging to your revenue goals.
+- [Strategic Acquisition Mapping](https://boramedianetwork.com/services/strategic-acquisition-mapping): Map every path a customer takes to find you, then fix the gaps that cost you sales.
+- [Consultancy](https://boramedianetwork.com/services/consultancy): Senior marketing guidance on demand for leaders who need expert advice without a full-time hire.
+- [Email & SMS Automation](https://boramedianetwork.com/services/email-sms-automation): Automated email and SMS journeys that nurture leads, recover sales and bring customers back.
+- [CRM Implementation](https://boramedianetwork.com/services/crm-implementation): CRM setup, pipelines and integrations that give sales and marketing one source of truth.
+- [Branding](https://boramedianetwork.com/services/branding): Brand strategy, identity and messaging that make you recognizable, credible and easy to choose.
+- [Graphic Design](https://boramedianetwork.com/services/graphic-design): On-brand design for digital and print, from social graphics to reports, presentations and signage.
+- [Ad Creative](https://boramedianetwork.com/services/ad-creative): Static, video and motion ads built to stop the scroll and tested to find what actually converts.
+- [Sales Enablement Material](https://boramedianetwork.com/services/sales-enablement-material): Pitch decks, case studies, one-pagers and proposals that help your sales team close more deals.
 
 ## Digital Advertising
 [Digital Advertising](https://boramedianetwork.com/services/digital-advertising)
@@ -51,7 +72,7 @@
 [FAQ](https://boramedianetwork.com/faq)
 
 ## Privacy Policy
-[Privacy Policy](https://boramedianetwork.com/privacy)
+[Privacy Policy](https://boramedianetwork.com/privacy-policy)
 
 ## Terms of Service
-[Terms of Service](https://boramedianetwork.com/terms)
+[Terms of Service](https://boramedianetwork.com/terms-of-service)
