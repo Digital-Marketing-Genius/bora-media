@@ -12,6 +12,7 @@ CATEGORIES = [
 ]
 
 CASES = {
+    "alberta-furniture-retailer": ("$211K in online sales for an Alberta furniture retailer", "Audit, eCommerce tracking and a rebuilt Google Ads account turned unproven spend into 2.98x ROAS."),
     "art-studio": ("932% ROAS for a Calgary art studio", "Clean conversion tracking and a conversion-first Google Ads build turned a skeptical owner into a believer."),
     "calgary-hotel": ("CA$3.88M conversion value from CA$91K spend", "Tracking, Performance Max and disciplined optimization for a Calgary hotel."),
     "folding-door-manufacturer": ("11.65x ROI in six months", "Better attribution, lead routing and objection-led messaging for a Canadian manufacturer."),
@@ -148,7 +149,7 @@ SERVICES = [
   ("Do you use Performance Max?", "Yes, when it fits. We use Performance Max with strong conversion data, clear asset groups and brand safeguards, alongside Search campaigns that keep control over key terms."),
   ("How soon will I see results?", "Search campaigns often generate leads in the first weeks. Expect two to three months for optimization and bidding strategies to mature fully."),
 ],
-"cases": ["art-studio", "calgary-hotel", "plumbing"], "related": ["landing-pages", "tracking-and-analytics", "meta-ads"],
+"cases": ["alberta-furniture-retailer", "art-studio", "calgary-hotel"], "related": ["landing-pages", "tracking-and-analytics", "meta-ads"],
 },
 {
 "slug": "meta-ads", "name": "Meta Ads", "cat": "advertising", "icon": "social",
@@ -249,7 +250,7 @@ SERVICES = [
   ("What is server-side tracking and do I need it?", "Server-side tagging sends data through your own server, improving accuracy and privacy control. It is valuable for higher-spend advertisers and e-commerce brands."),
   ("What does reporting include?", "A live dashboard with spend, leads, cost per lead, conversion rates and revenue by channel, plus a monthly written summary with recommendations."),
 ],
-"cases": ["calgary-hotel", "folding-door-manufacturer"], "related": ["google-ads", "crm-implementation", "conversion-rate-optimization"],
+"cases": ["alberta-furniture-retailer", "calgary-hotel", "folding-door-manufacturer"], "related": ["google-ads", "crm-implementation", "conversion-rate-optimization"],
 },
 # ---------------------------------------------------------------- AI
 {

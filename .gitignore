@@ -1,2 +1,4 @@
 .DS_Store
 blog/wp-config.php
+__pycache__/
+*.pyc
