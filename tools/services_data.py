@@ -13,6 +13,7 @@ CATEGORIES = [
 
 CASES = {
     "alberta-furniture-retailer": ("$211K in online sales for an Alberta furniture retailer", "Audit, eCommerce tracking and a rebuilt Google Ads account turned unproven spend into 2.98x ROAS."),
+    "red-deer-interior-design": ("$92.5K in online sales for a Red Deer design studio", "Built from zero: tracking, keyword research and optimization delivered 4.26x ROAS at a $0.77 CPC."),
     "art-studio": ("932% ROAS for a Calgary art studio", "Clean conversion tracking and a conversion-first Google Ads build turned a skeptical owner into a believer."),
     "calgary-hotel": ("CA$3.88M conversion value from CA$91K spend", "Tracking, Performance Max and disciplined optimization for a Calgary hotel."),
     "folding-door-manufacturer": ("11.65x ROI in six months", "Better attribution, lead routing and objection-led messaging for a Canadian manufacturer."),
@@ -149,7 +150,7 @@ SERVICES = [
   ("Do you use Performance Max?", "Yes, when it fits. We use Performance Max with strong conversion data, clear asset groups and brand safeguards, alongside Search campaigns that keep control over key terms."),
   ("How soon will I see results?", "Search campaigns often generate leads in the first weeks. Expect two to three months for optimization and bidding strategies to mature fully."),
 ],
-"cases": ["alberta-furniture-retailer", "art-studio", "calgary-hotel"], "related": ["landing-pages", "tracking-and-analytics", "meta-ads"],
+"cases": ["alberta-furniture-retailer", "red-deer-interior-design", "art-studio"], "related": ["landing-pages", "tracking-and-analytics", "meta-ads"],
 },
 {
 "slug": "meta-ads", "name": "Meta Ads", "cat": "advertising", "icon": "social",
