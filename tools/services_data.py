@@ -14,6 +14,7 @@ CATEGORIES = [
 CASES = {
     "alberta-furniture-retailer": ("$211K in online sales for an Alberta furniture retailer", "Audit, eCommerce tracking and a rebuilt Google Ads account turned unproven spend into 2.98x ROAS."),
     "red-deer-interior-design": ("$92.5K in online sales for a Red Deer design studio", "Built from zero: tracking, keyword research and optimization delivered 4.26x ROAS at a $0.77 CPC."),
+    "hardy-bear-tree-removal": ("379 leads at $13.42 each for Hardy Bear", "Google Ads, Meta, landing pages and FireSmart creative built a lead engine from zero for a St. Albert tree company."),
     "art-studio": ("932% ROAS for a Calgary art studio", "Clean conversion tracking and a conversion-first Google Ads build turned a skeptical owner into a believer."),
     "calgary-hotel": ("CA$3.88M conversion value from CA$91K spend", "Tracking, Performance Max and disciplined optimization for a Calgary hotel."),
     "folding-door-manufacturer": ("11.65x ROI in six months", "Better attribution, lead routing and objection-led messaging for a Canadian manufacturer."),
@@ -98,7 +99,7 @@ SERVICES = [
   ("Can you build on my current website platform?", "Yes. We can build within WordPress, Webflow, Shopify, HubSpot and most modern platforms, or create stand-alone pages on a fast subdomain."),
   ("Do you run the A/B tests too?", "Yes. We plan, launch and analyze tests, then roll out winners so your page keeps getting stronger."),
 ],
-"cases": ["plumbing", "art-studio"], "related": ["conversion-rate-optimization", "google-ads", "meta-ads"],
+"cases": ["hardy-bear-tree-removal", "plumbing", "art-studio"], "related": ["conversion-rate-optimization", "google-ads", "meta-ads"],
 },
 {
 "slug": "conversion-rate-optimization", "name": "Conversion-Rate Optimization", "cat": "websites", "icon": "trend",
@@ -175,7 +176,7 @@ SERVICES = [
   ("How much should I spend on Meta?", "Enough to give each campaign room to learn. We will recommend a starting budget based on your cost per result goals and offer."),
   ("Do you manage Instagram too?", "Yes. Meta Ads covers Facebook, Instagram, Messenger and the Audience Network from one account."),
 ],
-"cases": ["professional-services", "folding-door-manufacturer"], "related": ["ad-creative", "google-ads", "landing-pages"],
+"cases": ["hardy-bear-tree-removal", "professional-services", "folding-door-manufacturer"], "related": ["ad-creative", "google-ads", "landing-pages"],
 },
 {
 "slug": "linkedin-ads", "name": "LinkedIn Ads", "cat": "advertising", "icon": "briefcase",
