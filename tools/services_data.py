@@ -15,6 +15,10 @@ CASES = {
     "alberta-furniture-retailer": ("$211K in online sales for an Alberta furniture retailer", "Audit, eCommerce tracking and a rebuilt Google Ads account turned unproven spend into 2.98x ROAS."),
     "red-deer-interior-design": ("$92.5K in online sales for a Red Deer design studio", "Built from zero: tracking, keyword research and optimization delivered 4.26x ROAS at a $0.77 CPC."),
     "hardy-bear-tree-removal": ("379 leads at $13.42 each for Hardy Bear", "Google Ads, Meta, landing pages and FireSmart creative built a lead engine from zero for a St. Albert tree company."),
+    "canstrux-website": ("Website: Canstrux Inc.", "A bold, lead-ready website for a Calgary home builder."),
+    "cropmind-website": ("Website: CropMind", "A SaaS website that makes AI crop intelligence easy to buy."),
+    "hardybear-website": ("Website: Hardy Bear Tree Service", "A quote-first website for a rebranded St. Albert tree service."),
+    "telvara-website": ("Website: Telvara Solutions", "An editorial, high-trust website for a Calgary cloud and marketing consultancy."),
     "art-studio": ("932% ROAS for a Calgary art studio", "Clean conversion tracking and a conversion-first Google Ads build turned a skeptical owner into a believer."),
     "calgary-hotel": ("CA$3.88M conversion value from CA$91K spend", "Tracking, Performance Max and disciplined optimization for a Calgary hotel."),
     "folding-door-manufacturer": ("11.65x ROI in six months", "Better attribution, lead routing and objection-led messaging for a Canadian manufacturer."),
@@ -49,7 +53,7 @@ SERVICES = [
   ("Can you write the copy?", "We can. Our team writes conversion-focused copy based on customer research, or we can refine copy your team has already drafted."),
   ("What happens after launch?", "We monitor speed, forms and tracking, then review real visitor behaviour at 30 and 90 days to recommend improvements. Ongoing care plans are available."),
 ],
-"cases": ["optisage", "professional-services"], "related": ["performance-websites", "landing-pages", "conversion-rate-optimization"],
+"cases": ["canstrux-website", "cropmind-website", "telvara-website"], "related": ["performance-websites", "landing-pages", "conversion-rate-optimization"],
 },
 {
 "slug": "performance-websites", "name": "Performance Websites", "cat": "websites", "icon": "gauge",
@@ -74,7 +78,7 @@ SERVICES = [
   ("What does monthly optimization include?", "Typical work includes speed fixes, new sections or pages, form improvements, A/B tests and SEO updates, chosen from a backlog ranked by expected impact."),
   ("How do you measure success?", "We track Core Web Vitals, organic visibility, conversion rate and lead volume against the baseline we set in the first audit."),
 ],
-"cases": ["optisage", "professional-services"], "related": ["web-design-development", "conversion-rate-optimization", "search-engine-optimization"],
+"cases": ["cropmind-website", "hardybear-website", "optisage"], "related": ["web-design-development", "conversion-rate-optimization", "search-engine-optimization"],
 },
 {
 "slug": "landing-pages", "name": "Landing Pages", "cat": "websites", "icon": "layout",

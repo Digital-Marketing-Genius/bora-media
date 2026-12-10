@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Website Case Study: Canstrux Inc. | Bora Media</title>
+  <meta name="description" content="How Bora Media designed and built canstruxcalgary.ca for Canstrux Inc.: a bold, lead-ready website for a calgary home builder, with PageSpeed scores and key features." />
+  <link rel="canonical" href="https://boramedianetwork.com/case-study/canstrux-website" />
+
+  <!-- Social -->
+  <meta property="og:title" content="Website Case Study: Canstrux Inc." />
+  <meta property="og:description" content="A bold, lead-ready website for a Calgary home builder." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://boramedianetwork.com/case-study/canstrux-website" />
+  <meta property="og:image" content="https://boramedianetwork.com/images/web-canstrux-1.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Website Case Study: Canstrux Inc." />
+  <meta name="twitter:description" content="A bold, lead-ready website for a Calgary home builder." />
+  <meta name="twitter:image" content="https://boramedianetwork.com/images/web-canstrux-1.webp" />
+
+  <link rel="icon" href="/images/favicon.webp" sizes="32x32">
+  <link rel="apple-touch-icon" href="/images/bora-logo.webp">
+
+  <style>
+    :root{ --ink:#061A38; --muted:#F6F8FB;
+      --aqua:#19D0C9; --blue:#3B73FF; --magenta:#FF278E; --orange:#FF8650;
+      --radius:14px; --shadow:0 8px 30px rgba(6,26,56,.08);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+    img{max-width:100%;height:auto}
+    .container{max-width:1200px;margin:0 auto;padding:0 20px}
+
+    /* Header */
+    header{position:sticky; top:0; z-index:1000; background:#fff; box-shadow:0 4px 16px rgba(0,0,0,.06)}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+    .brand img{width:34px;height:34px;border-radius:8px}
+    .brand span{font-size:18px}
+    nav ul{display:flex;list-style:none;gap:26px}
+    nav a{text-decoration:none;color:var(--ink);padding:8px 0;position:relative;font-weight:600}
+    nav a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--aqua);transition:width .2s ease}
+    nav a:hover::after, nav a[aria-current="page"]::after{width:100%}
+    .has-dd{position:relative}
+    .chev{width:14px;height:14px;vertical-align:-2px;margin-left:6px}
+    .dropdown{position:absolute;top:120%;left:0;min-width:260px;background:#fff;border:1px solid rgba(6,26,56,.10);border-radius:12px;box-shadow:var(--shadow);padding:8px;display:none}
+    .has-dd:hover .dropdown{display:block}
+    .dropdown a{display:block;padding:10px 12px;border-radius:8px}
+    .dropdown a:hover{background:rgba(25,208,201,.10)}
+    .btn{background:var(--blue);color:#fff;border:0;border-radius:12px;padding:10px 16px;font-weight:700;cursor:pointer;transition:transform .15s ease, filter .2s ease;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+    .btn:hover{transform:translateY(-1px);filter:brightness(.95)}
+    .btn.alt{background:#fff;color:var(--ink);border:1px solid rgba(6,26,56,.12)}
+    .btn.aqua{background:var(--aqua);color:#061A38}
+    .hamburger{display:none;width:44px;height:44px;border:0;background:transparent;cursor:pointer;border-radius:12px}
+    .hamburger .bar{display:block;width:24px;height:2px;margin:5px auto;background:var(--ink);transition:.25s}
+    .mobile-panel{display:none;background:#fff;border-top:1px solid rgba(6,26,56,.08);padding:10px 0}
+    .mobile-panel a{display:block;padding:10px 4px;text-decoration:none;color:var(--ink)}
+    .mobile-sub{padding-left:14px}
+    .show{display:block}
+
+    /* Hero */
+    .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#071B3A 0%, #0C254B 100%);color:#fff;padding:110px 0 80px}
+    .blob,.blob2{position:absolute;border-radius:50%;filter:blur(40px);opacity:.22;animation:float 16s infinite ease-in-out}
+    .blob{width:420px;height:420px;background:radial-gradient(circle at 30% 30%, #24E4DC, transparent 60%);top:-120px;left:-120px}
+    .blob2{width:380px;height:380px;background:radial-gradient(circle at 70% 70%, #FF6A9F, transparent 60%);bottom:-120px;right:-120px;animation-delay:6s}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(18px)}}
+    .hero h1{font-size:clamp(30px,5vw,52px);line-height:1.15;text-align:center;margin:0 auto 10px;max-width:980px;font-weight:900}
+    .hero p.lead{text-align:center;color:rgba(255,255,255,.88);font-size:clamp(16px,2.2vw,20px);max-width:860px;margin:0 auto 18px}
+    .meta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;opacity:.9}
+    .meta .tag{background:rgba(25,208,201,.18);border:1px solid rgba(25,208,201,.35);padding:6px 10px;border-radius:999px;font-size:13px}
+    .cta-row{margin-top:16px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+    /* Sections */
+    .section{padding:80px 0}
+    .muted{background:var(--muted)}
+    .title{text-align:center;font-size:clamp(26px,4vw,40px);line-height:1.2;margin-bottom:14px;font-weight:900}
+    .eyebrow{letter-spacing:2px;color:var(--aqua);font-weight:700;text-transform:uppercase;font-size:12px;text-align:center;margin-bottom:10px}
+    .center-note{max-width:780px;margin:0 auto 20px;text-align:center;color:rgba(6,26,56,.8)}
+
+    /* Story grid */
+    .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+    .panel{background:#fff;border:1px solid rgba(6,26,56,.08);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+    .panel h3{margin-bottom:8px}
+    .bullets{list-style:none;margin-top:6px}
+    .bullets li{margin:10px 0;display:flex;gap:10px}
+    .bullets svg{width:16px;height:16px;margin-top:3px}
+
+    /* Stats */
+    .stats{display:flex;flex-wrap:wrap;gap:22px;margin-top:22px}
+    .stat{flex:1 1 calc(25% - 17px);min-width:200px;text-align:center;background:#fff;border:1px solid rgba(6,26,56,.08);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+    .num{font-size:38px;font-weight:900;margin-bottom:6px}
+    .tone-aqua .num{color:var(--aqua)} .tone-blue .num{color:var(--blue)}
+    .tone-magenta .num{color:var(--magenta)} .tone-orange .num{color:var(--orange)}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+    .gallery img{border-radius:14px;border:1px solid rgba(6,26,56,.08);box-shadow:var(--shadow)}
+    .gallery .col{display:grid;gap:18px}
+
+    /* Final CTA + Footer */
+    .final{background:#071B3A;color:#fff;text-align:center;padding:90px 0;border-top:1px solid rgba(255,255,255,.08)}
+    .final h2{font-size:clamp(24px,4vw,40px); margin-bottom:12px}
+    .final p{max-width:760px;margin:0 auto 24px;color:rgba(255,255,255,.88)}
+    .final .btn{display:inline-flex;margin-inline:auto}
+
+    footer{background:var(--muted)}
+    .f-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:start;padding:50px 0 20px}
+    .f-col{min-width:0}
+    .footer-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:900}
+    .footer-logo img{width:28px;height:28px;border-radius:6px}
+    .f-links{list-style:none;margin-top:10px}
+    .f-links li{margin:8px 0}
+    .f-links a{text-decoration:none;color:rgba(6,26,56,.75)}
+    .f-links a:hover{color:var(--ink)}
+    .social{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
+    .social a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg, rgba(59,115,255,.18), rgba(25,208,201,.18));border:1px solid rgba(6,26,56,.12);transition:transform .15s ease, box-shadow .2s ease}
+    .social a:hover{transform:translateY(-2px); box-shadow:var(--shadow)}
+    .social svg{width:18px;height:18px}
+    .f-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;border-top:1px solid rgba(6,26,56,.1)}
+    .mini{display:flex;gap:16px;list-style:none}
+
+    /* Responsive */
+    @media (max-width:1024px){ .grid{grid-template-columns:1fr} .gallery{grid-template-columns:1fr} .stat{flex:1 1 calc(50% - 11px)} }
+    @media (max-width:860px){ nav{display:none} .hamburger{display:block} .hero{padding:96px 0 68px} .f-cols{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:620px){ .f-bottom{flex-direction:column;text-align:center} .mini{flex-wrap:wrap;justify-content:center} .stat{flex:1 1 100%} }
+    @media (max-width:520px){ .f-cols{grid-template-columns:1fr} }
+    /* Website case study additions */
+    .scores{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+    .scores .panel h3{text-align:center;margin-bottom:14px}
+    .rings{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .ring{position:relative;text-align:center}
+    .ring svg{width:92px;height:92px;transform:rotate(-90deg)}
+    .ring .trk{fill:none;stroke:rgba(6,26,56,.08);stroke-width:10}
+    .ring .val{fill:none;stroke-width:10;stroke-linecap:round}
+    .ring .rv{position:absolute;left:0;right:0;top:30px;font-size:26px;font-weight:900}
+    .ring p{font-size:13px;color:rgba(6,26,56,.75);margin-top:4px}
+    .browser{border-radius:14px;overflow:hidden;border:1px solid rgba(6,26,56,.1);box-shadow:0 20px 50px rgba(6,26,56,.14);background:#fff}
+    .browser .bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#EEF2F7;border-bottom:1px solid rgba(6,26,56,.08)}
+    .browser .bar i{width:11px;height:11px;border-radius:50%;background:#FF5F57;display:block}
+    .browser .bar i:nth-child(2){background:#FEBC2E}.browser .bar i:nth-child(3){background:#28C840}
+    .browser .bar span{margin-left:12px;font-size:13px;color:rgba(6,26,56,.6);background:#fff;border-radius:8px;padding:3px 12px}
+    .browser img{display:block;width:100%;height:auto}
+    .shots{display:grid;gap:26px;max-width:1040px;margin:22px auto 0}
+    .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+    .feat .panel h3{font-size:18px}
+    .feat .panel p{color:rgba(6,26,56,.8);font-size:15.5px}
+    .bullets li span{flex:1}
+    @media (max-width:1024px){ .scores{grid-template-columns:1fr} .feat{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:620px){ .feat{grid-template-columns:1fr} .rings{grid-template-columns:repeat(2,1fr)} }
+  </style>
+  <link rel="stylesheet" href="/assets/site-chrome.css?v=20261209">
+</head>
+<body>
+  <!-- Header -->
+  <header id="bm-header">
+    <div class="bm-header-inner">
+      <a class="bm-brand" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+      <nav class="bm-nav" aria-label="Primary navigation"><ul><li><a href="/">Home</a></li><li class="bm-has-mega"><a class="bm-dd-toggle" href="/services" aria-haspopup="true">Services <svg class="bm-chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a><div class="bm-mega" aria-label="Services menu"><div class="bm-mega-inner"><div><h3><a href="/services/websites-landing-pages">Websites</a></h3><ul><li><a href="/services/web-design-development">Web Design &amp; Development</a></li><li><a href="/services/performance-websites">Performance Websites</a></li><li><a href="/services/landing-pages">Landing Pages</a></li><li><a href="/services/conversion-rate-optimization">Conversion-Rate Optimization</a></li></ul></div><div><h3><a href="/services/digital-advertising">Digital Advertising</a></h3><ul><li><a href="/services/google-ads">Google Ads</a></li><li><a href="/services/meta-ads">Meta Ads</a></li><li><a href="/services/linkedin-ads">LinkedIn Ads</a></li><li><a href="/services/search-engine-optimization">Search Engine Optimization</a></li><li><a href="/services/tracking-and-analytics">Tracking and Analytics</a></li></ul></div><div><h3><a href="/services#ai">AI Services</a></h3><ul><li><a href="/services/ai-agent-creation">AI Agent Creation</a></li><li><a href="/services/ai-automation">AI Automation</a></li><li><a href="/services/ai-discovery-engine">AI Discovery Engine</a></li></ul></div><div><h3><a href="/services#strategy">Strategy</a></h3><ul><li><a href="/services/digital-marketing-strategy">Digital Marketing Strategy</a></li><li><a href="/services/strategic-acquisition-mapping">Strategic Acquisition Mapping</a></li><li><a href="/services/consultancy">Consultancy</a></li></ul></div><div><h3><a href="/services/marketing-automation">Automation</a></h3><ul><li><a href="/services/email-sms-automation">Email &amp; SMS Automation</a></li><li><a href="/services/crm-implementation">CRM Implementation</a></li></ul></div><div><h3><a href="/services/branding-design">Creative</a></h3><ul><li><a href="/services/branding">Branding</a></li><li><a href="/services/graphic-design">Graphic Design</a></li><li><a href="/services/ad-creative">Ad Creative</a></li><li><a href="/services/sales-enablement-material">Sales Enablement Material</a></li></ul></div></div><div class="bm-mega-foot"><p>21 services across websites, advertising, AI, strategy, automation and creative.</p><a href="/services">View all services &rarr;</a></div></div></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/resources">Resources</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></nav>
+      <a class="bm-btn bm-header-cta" href="/contact">Book a Call</a>
+      <button class="bm-hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel"><span class="bm-bar"></span><span class="bm-bar"></span><span class="bm-bar"></span></button>
+    </div>
+    <div class="bm-mobile-panel" id="mobilePanel" aria-label="Mobile navigation"><a href="/">Home</a><details><summary>Services</summary><div class="bm-mobile-group"><a href="/services"><strong>All services</strong></a><h4>Websites</h4><a href="/services/web-design-development">Web Design &amp; Development</a><a href="/services/performance-websites">Performance Websites</a><a href="/services/landing-pages">Landing Pages</a><a href="/services/conversion-rate-optimization">Conversion-Rate Optimization</a><h4>Digital Advertising</h4><a href="/services/google-ads">Google Ads</a><a href="/services/meta-ads">Meta Ads</a><a href="/services/linkedin-ads">LinkedIn Ads</a><a href="/services/search-engine-optimization">Search Engine Optimization</a><a href="/services/tracking-and-analytics">Tracking and Analytics</a><h4>AI Services</h4><a href="/services/ai-agent-creation">AI Agent Creation</a><a href="/services/ai-automation">AI Automation</a><a href="/services/ai-discovery-engine">AI Discovery Engine</a><h4>Strategy</h4><a href="/services/digital-marketing-strategy">Digital Marketing Strategy</a><a href="/services/strategic-acquisition-mapping">Strategic Acquisition Mapping</a><a href="/services/consultancy">Consultancy</a><h4>Automation</h4><a href="/services/email-sms-automation">Email &amp; SMS Automation</a><a href="/services/crm-implementation">CRM Implementation</a><h4>Creative</h4><a href="/services/branding">Branding</a><a href="/services/graphic-design">Graphic Design</a><a href="/services/ad-creative">Ad Creative</a><a href="/services/sales-enablement-material">Sales Enablement Material</a></div></details><a href="/case-studies">Case Studies</a><a href="/resources">Resources</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a class="bm-btn" href="/contact">Book a Call</a></div>
+  </header>
+
+    <!-- HERO -->
+  <section class="hero">
+    <div class="blob" aria-hidden="true"></div>
+    <div class="blob2" aria-hidden="true"></div>
+    <div class="container">
+      <h1>A bold, lead-ready website for a Calgary home builder | Canstrux Inc.</h1>
+      <p class="lead">Canstrux Inc. builds custom homes, carriage homes and modular homes, restores building envelopes and completes commercial tenant improvements across Calgary, Airdrie, Cochrane and Okotoks. We designed and built a dark, confident website that showcases seven service lines and turns visitors into consultation requests.</p>
+      <div class="meta">
+        <span class="tag">Industry: Construction &amp; Home Building</span>
+        <span class="tag">Region: Calgary, AB</span>
+        <span class="tag">Service: Website Design &amp; Development</span>
+        <span class="tag">Live site: canstruxcalgary.ca</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="https://canstruxcalgary.ca/" target="_blank" rel="noopener">Visit the live site</a>
+        <a class="btn alt" href="/services/web-design-development">Our web design service</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCORES -->
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Built to perform</p>
+      <h2 class="title">Google PageSpeed Insights scores</h2>
+      <p class="center-note">Measured with Google PageSpeed Insights on December 10, 2026. Scores out of 100.</p>
+      <div class="scores">
+        <article class="panel"><h3>Mobile</h3><div class="rings"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="val" style="stroke:#19D0C9;stroke-dasharray:323.4 400"/></svg><span class="rv">99</span><p>Performance</p></div><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="val" style="stroke:#19D0C9;stroke-dasharray:316.9 400"/></svg><span class="rv">97</span><p>Accessibility</p></div><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="val" style="stroke:#19D0C9;stroke-dasharray:313.6 400"/></svg><span class="rv">96</span><p>Best Practices</p></div><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="val" style="stroke:#19D0C9;stroke-dasharray:300.6 400"/></svg><span class="rv">92</span><p>SEO</p></div></div></article>
+        <article class="panel"><h3>Desktop</h3><div class="rings"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="val" style="stroke:#FF8650;stroke-dasharray:267.9 400"/></svg><span class="rv">82</span><p>Performance</p></div><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="val" style="stroke:#19D0C9;stroke-dasharray:316.9 400"/></svg><span class="rv">97</span><p>Accessibility</p></div><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="val" style="stroke:#19D0C9;stroke-dasharray:313.6 400"/></svg><span class="rv">96</span><p>Best Practices</p></div><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="val" style="stroke:#19D0C9;stroke-dasharray:300.6 400"/></svg><span class="rv">92</span><p>SEO</p></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRIEF & APPROACH -->
+  <section class="section muted">
+    <div class="container grid">
+      <article class="panel"><h3>The brief</h3><ul class="bullets"><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>Present seven distinct services, from building envelope restoration to custom builds, without overwhelming visitors.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>Build trust for high-value projects where homeowners and businesses compare several contractors.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>Capture qualified project inquiries with enough detail for the team to follow up quickly.</span></li></ul></article>
+      <aside class="panel"><h3>Our approach</h3><ul class="bullets"><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>A dark design system with burnt orange accents and strong condensed headlines that feel solid and premium.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>Each service gets its own page, linked from the homepage with clear, descriptive anchor text for search.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>Proof is placed throughout: featured projects, an eight-step process, testimonials and the team&#x27;s 150+ years of combined experience.</span></li></ul></aside>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">What we built</p>
+      <h2 class="title">Key features of the site</h2>
+      <div class="feat"><article class="panel"><h3>Seven service pages</h3><p>Cladding and exteriors, carriage homes, modular homes, renovations, commercial tenant improvements, custom homes and basements.</p></article><article class="panel"><h3>Featured projects</h3><p>Photo-led project sections across commercial, carriage home, envelope, custom and modular work.</p></article><article class="panel"><h3>Eight-step process</h3><p>A clear path from site tour through to warranty support that sets expectations before the first call.</p></article><article class="panel"><h3>Trust signals</h3><p>Licensed and insured, 150+ years combined experience, five-star testimonials and a client portal.</p></article><article class="panel"><h3>Consultation form</h3><p>Captures name, contact details, project type and a project description, with privacy consent.</p></article><article class="panel"><h3>Building envelope FAQ</h3><p>Answers common questions in a format that also supports search and AI answer visibility.</p></article></div>
+    </div>
+  </section>
+
+  <!-- SCREENSHOTS -->
+  <section class="section muted">
+    <div class="container">
+      <p class="eyebrow">The result</p>
+      <h2 class="title">A look at the live site</h2>
+      <div class="shots"><figure class="browser"><div class="bar"><i></i><i></i><i></i><span>canstruxcalgary.ca</span></div><img src="/images/web-canstrux-1.webp" alt="Canstrux Inc. website screenshot 1" loading="eager"></figure><figure class="browser"><div class="bar"><i></i><i></i><i></i><span>canstruxcalgary.ca</span></div><img src="/images/web-canstrux-2.webp" alt="Canstrux Inc. website screenshot 2" loading="lazy"></figure></div>
+      <div class="cta-row" style="margin-top:22px"><a class="btn" href="https://canstruxcalgary.ca/" target="_blank" rel="noopener">Visit canstruxcalgary.ca</a></div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final">
+    <div class="container">
+      <h2>Want a website that works this hard?</h2>
+      <p>We design and build fast, search-ready websites that explain your offer clearly and turn the right visitors into leads.</p>
+      <a class="btn" href="/contact">Schedule Your Free Consultation</a>
+    </div>
+  </section>
+
+<!-- Footer -->
+  <footer id="bm-footer">
+    <div class="bm-container">
+      <div class="bm-f-cols">
+        <div class="bm-f-col">
+          <a class="bm-footer-logo" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+          <p>Data-driven marketing that delivers measurable growth.</p>
+          <div class="bm-social" aria-label="Social media"><a href="https://www.youtube.com/@BoraMediaAgency" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M23 12s0-3-1-4a3 3 0 0 0-2-2C18 5 12 5 12 5s-6 0-8 1a3 3 0 0 0-2 2C1 9 1 12 1 12s0 3 1 4a3 3 0 0 0 2 2c2 1 8 1 8 1s6 0 8-1a3 3 0 0 0 2-2c1-1 1-4 1-4ZM10 8l6 4-6 4V8Z" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/bora-media-network/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 8h2.9v13H3V8Zm6 0h2.8v1.8h.1c.4-.8 1.5-2 3.4-2 3.6 0 4.3 2.3 4.3 5.2V21H17V14.7c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V8Z" fill="currentColor"/></svg></a><a href="https://www.instagram.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 2H8A6 6 0 0 0 2 8v8a6 6 0 0 0 6 6h8a6 6 0 0 0 6-6V8a6 6 0 0 0-6-6Zm4 14a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4Zm-8 1.5A4.5 4.5 0 1 0 7.5 13 4.51 4.51 0 0 0 12 17.5Zm5-9.9a1.1 1.1 0 1 0-1.1-1.1 1.1 1.1 0 0 0 1.1 1.1Z" fill="currentColor"/></svg></a><a href="https://www.facebook.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.2l.8-3H14V9Z" fill="currentColor"/></svg></a></div>
+        </div>
+        <div class="bm-f-col"><h4>Services</h4><ul class="bm-f-links"><li><a href="/services/websites-landing-pages">Websites</a></li><li><a href="/services/digital-advertising">Digital Advertising</a></li><li><a href="/services#ai">AI Services</a></li><li><a href="/services#strategy">Strategy</a></li><li><a href="/services/marketing-automation">Automation</a></li><li><a href="/services/branding-design">Creative</a></li><li><a href="/services">All Services</a></li></ul></div>
+        <div class="bm-f-col"><h4>Company</h4><ul class="bm-f-links"><li><a href="/about">About Us</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/careers">Careers</a></li><li><a href="/contact">Contact</a></li></ul></div>
+        <div class="bm-f-col"><h4>Resources</h4><ul class="bm-f-links"><li><a href="/blog">Blog</a></li><li><a href="/guides">Guides</a></li><li><a href="/webinars">Webinars</a></li><li><a href="/resource/marketing-budget-calculator">Budget Calculator</a></li><li><a href="/faq">FAQ</a></li></ul></div>
+      </div>
+      <div class="bm-f-bottom">
+        <p>&copy; <span id="year" class="current-year">2026</span> Bora Media Network. All rights reserved.</p>
+        <ul class="bm-mini"><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms-of-service">Terms of Service</a></li></ul>
+      </div>
+    </div>
+  </footer>
+
+    <!-- JSON-LD -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A bold, lead-ready website for a Calgary home builder | Canstrux Inc.", "description": "How Bora Media designed and built canstruxcalgary.ca for Canstrux Inc.: a bold, lead-ready website for a calgary home builder, with PageSpeed scores and key features.", "about": {"@type": "Organization", "name": "Canstrux Inc.", "url": "https://canstruxcalgary.ca/"}, "author": {"@type": "Organization", "name": "Bora Media Network"}, "publisher": {"@type": "Organization", "name": "Bora Media Network", "logo": {"@type": "ImageObject", "url": "https://boramedianetwork.com/images/bora-logo.webp"}}, "image": "https://boramedianetwork.com/images/web-canstrux-1.webp", "datePublished": "2026-12-10", "url": "https://boramedianetwork.com/case-study/canstrux-website"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://boramedianetwork.com/"}, {"@type": "ListItem", "position": 2, "name": "Case Studies", "item": "https://boramedianetwork.com/case-studies"}, {"@type": "ListItem", "position": 3, "name": "Canstrux Inc. website", "item": "https://boramedianetwork.com/case-study/canstrux-website"}]}</script>
+  <script src="/assets/site-chrome.js?v=20261209" defer></script>
+</body>
+</html>
