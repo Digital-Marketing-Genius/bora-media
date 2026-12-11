@@ -114,7 +114,7 @@ def footer_html():
         </div>
         <div class="bm-f-col"><h4>Services</h4><ul class="bm-f-links">{svc}<li><a href="/services">All Services</a></li></ul></div>
         <div class="bm-f-col"><h4>Company</h4><ul class="bm-f-links"><li><a href="/about">About Us</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/careers">Careers</a></li><li><a href="/contact">Contact</a></li></ul></div>
-        <div class="bm-f-col"><h4>Resources</h4><ul class="bm-f-links"><li><a href="/blog">Blog</a></li><li><a href="/guides">Guides</a></li><li><a href="/webinars">Webinars</a></li><li><a href="/resource/marketing-budget-calculator">Budget Calculator</a></li><li><a href="/faq">FAQ</a></li></ul></div>
+        <div class="bm-f-col"><h4>Resources</h4><ul class="bm-f-links"><li><a href="/blog">Blog</a></li><li><a href="/resources">Resource Library</a></li><li><a href="/training/digital-marketing-bootcamp">Marketing Bootcamp</a></li><li><a href="/resource/marketing-budget-calculator">Budget Calculator</a></li><li><a href="/resource/marketing-glossary">Marketing Glossary</a></li></ul></div>
       </div>
       <div class="bm-f-bottom">
         <p>&copy; <span id="year" class="current-year">{datetime.date.today().year}</span> Bora Media Network. All rights reserved.</p>

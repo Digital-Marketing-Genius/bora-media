@@ -1,6 +1,26 @@
 RewriteEngine On
 
 # ==========================================
+# 00. ONE HOST: send www to the bare domain (SEO: avoids duplicate site)
+# ==========================================
+RewriteCond %{HTTP_HOST} ^www\.boramedianetwork\.com$ [NC]
+RewriteRule ^(.*)$ https://boramedianetwork.com/$1 [R=301,L]
+
+# ==========================================
+# 01. NO TRAILING SLASHES on page URLs (real folders are left alone)
+# ==========================================
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+# ==========================================
+# 02. DUPLICATE PAGES
+# ==========================================
+RewriteRule ^guides/?$ /resources [R=301,L]
+RewriteRule ^webinars?/?$ /training/digital-marketing-bootcamp [R=301,L]
+# Temporary until the real FAQ page is built
+RewriteRule ^faq/?$ /resource/marketing-glossary [R=302,L]
+
+# ==========================================
 # 0. SERVICES HUB
 # ==========================================
 # /services is a folder AND a page; serve the page at the clean URL.

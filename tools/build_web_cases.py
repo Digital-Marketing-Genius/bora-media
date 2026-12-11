@@ -128,8 +128,8 @@ def build():
     head0 = head0[:head0.index("    /* Furniture case study additions */")] + CSS + head0[head0.index("  </style>") + len("  </style>"):]
     for c in WEB_CASES:
         url = f"{SITE}/case-study/{c['slug']}"; img = f"{SITE}/images/web-{c['shots'][0]}.webp"
-        title = f"Website Case Study: {c['client']} | Bora Media"
-        desc = f"How Bora Media designed and built {c['domain']} for {c['client']}: {c['h1'].lower()}, with PageSpeed scores and key features."
+        title = f"Website Case Study: {c['client']}" + (" | Bora Media Network" if len(c['client']) <= 21 else "")
+        desc = f"How Bora Media Network designed and built {c['domain']} for {c['client']}. See the PageSpeed scores, key features and live site."
         h = re.sub(r"<title>.*?</title>", f"<title>{e(title)}</title>", head0)
         for pat, val in [(r'(<meta name="description" content=")[^"]*', desc), (r'(<link rel="canonical" href=")[^"]*', url),
                          (r'((?:og|twitter):title" content=")[^"]*', f"Website Case Study: {c['client']}"),

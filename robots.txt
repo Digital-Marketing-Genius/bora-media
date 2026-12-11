@@ -1,0 +1,7 @@
+# robots.txt for boramedianetwork.com
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /partials/
+
+Sitemap: https://boramedianetwork.com/sitemap.xml
