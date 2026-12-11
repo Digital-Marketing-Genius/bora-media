@@ -110,3 +110,6 @@
 #bm-header .bm-mega h3 a{padding:0;margin:0;font-weight:800;display:inline}
 #bm-header .bm-mega-foot a{font-weight:700;padding:0;display:inline}
 #bm-header .bm-mobile-panel > a.bm-btn{display:flex;color:#fff;justify-content:center;border-bottom:0;padding:12px 16px;margin-top:14px}
+
+#bm-footer .bm-f-col p.bm-nap{font-size:14px;line-height:1.6;margin-top:12px}
+#bm-footer .bm-nap a{color:inherit;text-decoration:underline;text-underline-offset:2px}

@@ -93,7 +93,7 @@ def header_html():
         f'<details><summary>Services</summary><div class="bm-mobile-group"><a href="/services"><strong>All services</strong></a>{mobile_groups}</div></details><a href="/case-studies">', 1)
     return f'''<header id="bm-header">
     <div class="bm-header-inner">
-      <a class="bm-brand" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+      <a class="bm-brand" href="/"><img src="/images/bora-logo.webp" alt="Bora Media Network logo" width="34" height="34"><span>Bora Media Network</span></a>
       <nav class="bm-nav" aria-label="Primary navigation"><ul>{"".join(items)}</ul></nav>
       <a class="bm-btn bm-header-cta" href="/contact">Book a Call</a>
       <button class="bm-hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel"><span class="bm-bar"></span><span class="bm-bar"></span><span class="bm-bar"></span></button>
@@ -108,13 +108,14 @@ def footer_html():
     <div class="bm-container">
       <div class="bm-f-cols">
         <div class="bm-f-col">
-          <a class="bm-footer-logo" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+          <a class="bm-footer-logo" href="/"><img src="/images/bora-logo.webp" alt="Bora Media Network logo" width="34" height="34"><span>Bora Media Network</span></a>
           <p>Data-driven marketing that delivers measurable growth.</p>
+          <p class="bm-nap">6915 Ranchview Dr NW #151, Calgary, AB T3G 1R8<br><a href="tel:+15879731859">+1 (587) 973-1859</a> · <a href="mailto:hello@boramedianetwork.com">hello@boramedianetwork.com</a></p>
           <div class="bm-social" aria-label="Social media">{social}</div>
         </div>
         <div class="bm-f-col"><h4>Services</h4><ul class="bm-f-links">{svc}<li><a href="/services">All Services</a></li></ul></div>
         <div class="bm-f-col"><h4>Company</h4><ul class="bm-f-links"><li><a href="/about">About Us</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/careers">Careers</a></li><li><a href="/contact">Contact</a></li></ul></div>
-        <div class="bm-f-col"><h4>Resources</h4><ul class="bm-f-links"><li><a href="/blog">Blog</a></li><li><a href="/resources">Resource Library</a></li><li><a href="/training/digital-marketing-bootcamp">Marketing Bootcamp</a></li><li><a href="/resource/marketing-budget-calculator">Budget Calculator</a></li><li><a href="/resource/marketing-glossary">Marketing Glossary</a></li></ul></div>
+        <div class="bm-f-col"><h4>Resources</h4><ul class="bm-f-links"><li><a href="/blog">Blog</a></li><li><a href="/resources">Resource Library</a></li><li><a href="/training/digital-marketing-bootcamp">Marketing Bootcamp</a></li><li><a href="/resource/marketing-budget-calculator">Budget Calculator</a></li><li><a href="/resource/marketing-glossary">Marketing Glossary</a></li><li><a href="/faq">FAQ</a></li></ul></div>
       </div>
       <div class="bm-f-bottom">
         <p>&copy; <span id="year" class="current-year">{datetime.date.today().year}</span> Bora Media Network. All rights reserved.</p>

@@ -70,6 +70,17 @@
     section h2{font-size:clamp(22px,3vw,32px);margin-bottom:20px;font-weight:900;text-align:center}
     section p{margin-bottom:14px;max-width:900px;margin-inline:auto;text-align:center}
     .grid{display:grid;gap:20px}
+    .founder{display:grid;grid-template-columns:320px 1fr;gap:40px;align-items:start;margin-top:30px;text-align:left}
+    .founder p{text-align:left}
+    .founder .btn{text-decoration:none}
+    .founder img{width:100%;height:auto;border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover}
+    .founder h3{font-size:28px;margin:4px 0 14px}
+    .founder p{margin-bottom:12px}
+    .founder-role{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#19D0C9;margin-bottom:0!important}
+    .creds{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:8px}
+    .creds li{padding-left:26px;position:relative}
+    .creds li::before{content:"\2713";position:absolute;left:0;color:#19D0C9;font-weight:900}
+    @media (max-width:760px){.founder{grid-template-columns:1fr}.founder img{max-width:300px}}
     .team{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:30px}
     .team .card{background:var(--muted);border-radius:var(--radius);padding:20px;text-align:center;box-shadow:var(--shadow)}
     .team img{width:90px;height:90px;border-radius:50%;margin-inline:auto}
@@ -102,6 +113,7 @@
       .f-bottom{flex-direction:column;text-align:center}
     }
   </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://boramedianetwork.com/about#founder", "name": "Oluwatayo Alofun", "alternateName": "Tayo Alofun", "jobTitle": "Founder & Lead Strategist", "image": "https://boramedianetwork.com/images/team/oluwatayo-alofun.webp", "url": "https://boramedianetwork.com/about#founder", "sameAs": ["https://www.linkedin.com/in/oluwatayo-alofun"], "worksFor": {"@type": "Organization", "founder":{"@id":"https://boramedianetwork.com/about#founder"}, "name": "Bora Media Network", "url": "https://boramedianetwork.com/"}, "knowsAbout": ["Paid media", "Google Ads", "Meta Ads", "Programmatic advertising", "Conversion tracking", "Performance marketing"]}</script>
   <link rel="stylesheet" href="/assets/site-chrome.css?v=20261209">
 </head>
 <body>
@@ -111,7 +123,7 @@
   <!-- Header -->
   <header id="bm-header">
     <div class="bm-header-inner">
-      <a class="bm-brand" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+      <a class="bm-brand" href="/"><img src="/images/bora-logo.webp" alt="Bora Media Network logo" width="34" height="34"><span>Bora Media Network</span></a>
       <nav class="bm-nav" aria-label="Primary navigation"><ul><li><a href="/">Home</a></li><li class="bm-has-mega"><a class="bm-dd-toggle" href="/services" aria-haspopup="true">Services <svg class="bm-chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a><div class="bm-mega" aria-label="Services menu"><div class="bm-mega-inner"><div><h3><a href="/services/websites-landing-pages">Websites</a></h3><ul><li><a href="/services/web-design-development">Web Design &amp; Development</a></li><li><a href="/services/performance-websites">Performance Websites</a></li><li><a href="/services/landing-pages">Landing Pages</a></li><li><a href="/services/conversion-rate-optimization">Conversion-Rate Optimization</a></li></ul></div><div><h3><a href="/services/digital-advertising">Digital Advertising</a></h3><ul><li><a href="/services/google-ads">Google Ads</a></li><li><a href="/services/meta-ads">Meta Ads</a></li><li><a href="/services/linkedin-ads">LinkedIn Ads</a></li><li><a href="/services/search-engine-optimization">Search Engine Optimization</a></li><li><a href="/services/tracking-and-analytics">Tracking and Analytics</a></li></ul></div><div><h3><a href="/services#ai">AI Services</a></h3><ul><li><a href="/services/ai-agent-creation">AI Agent Creation</a></li><li><a href="/services/ai-automation">AI Automation</a></li><li><a href="/services/ai-discovery-engine">AI Discovery Engine</a></li></ul></div><div><h3><a href="/services#strategy">Strategy</a></h3><ul><li><a href="/services/digital-marketing-strategy">Digital Marketing Strategy</a></li><li><a href="/services/strategic-acquisition-mapping">Strategic Acquisition Mapping</a></li><li><a href="/services/consultancy">Consultancy</a></li></ul></div><div><h3><a href="/services/marketing-automation">Automation</a></h3><ul><li><a href="/services/email-sms-automation">Email &amp; SMS Automation</a></li><li><a href="/services/crm-implementation">CRM Implementation</a></li></ul></div><div><h3><a href="/services/branding-design">Creative</a></h3><ul><li><a href="/services/branding">Branding</a></li><li><a href="/services/graphic-design">Graphic Design</a></li><li><a href="/services/ad-creative">Ad Creative</a></li><li><a href="/services/sales-enablement-material">Sales Enablement Material</a></li></ul></div></div><div class="bm-mega-foot"><p>21 services across websites, advertising, AI, strategy, automation and creative.</p><a href="/services">View all services &rarr;</a></div></div></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/resources">Resources</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></nav>
       <a class="bm-btn bm-header-cta" href="/contact">Book a Call</a>
       <button class="bm-hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel"><span class="bm-bar"></span><span class="bm-bar"></span><span class="bm-bar"></span></button>
@@ -147,14 +159,25 @@
     </div>
   </section>
 
-  <!-- Team -->
-  <section>
+  <!-- Founder -->
+  <section id="founder">
     <div class="container">
-      <h2>Meet Our Team</h2>
-      <div class="grid team">
-        <div class="card"><img src="/images/team1.jpg" alt="Team member"><h4>Oluwatayo Alofun</h4><p>Founder & Paid Media Strategist</p></div>
-        <div class="card"><img src="/images/team2.jpg" alt="Team member"><h4>Jane Doe</h4><p>Creative Director</p></div>
-        <div class="card"><img src="/images/team3.jpg" alt="Team member"><h4>John Smith</h4><p>Data & Analytics Lead</p></div>
+      <h2>Meet the Founder</h2>
+      <div class="founder">
+        <img src="/images/team/oluwatayo-alofun.webp" alt="Oluwatayo (Tayo) Alofun, founder of Bora Media Network" width="640" height="800" loading="lazy">
+        <div>
+          <p class="founder-role">Founder &amp; Lead Strategist</p>
+          <h3>Oluwatayo (Tayo) Alofun</h3>
+          <p>Tayo founded Bora Media Network to give growing businesses the kind of measurable, revenue-focused marketing usually reserved for big brands. He has more than 15 years of hands-on experience in paid media and digital marketing, planning and managing campaigns across Google, Meta, LinkedIn and programmatic platforms.</p>
+          <p>He leads every engagement personally, from the first audit to weekly optimization, and is known for starting with measurement: when every lead and sale is tracked to its source, budget can follow results instead of guesswork.</p>
+          <ul class="creds">
+            <li>15+ years in paid media and digital marketing</li>
+            <li>Google certified in Search, Display and Display &amp; Video 360</li>
+            <li>Programmatic media buying experience</li>
+            <li>MBA candidate, Business Analytics, Sprott School of Business, Carleton University</li>
+          </ul>
+          <a class="btn founder-li" href="https://www.linkedin.com/in/oluwatayo-alofun" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        </div>
       </div>
     </div>
   </section>
@@ -170,7 +193,7 @@
   <!-- CTA -->
   <section class="final">
     <div class="container">
-      <h2>Ready to Grow with Bora Media?</h2>
+      <h2>Ready to Grow with Bora Media Network?</h2>
       <p>Let’s explore how we can partner with your brand to drive measurable results.</p>
       <a class="btn" href="/contact">Schedule Your Free Consultation</a>
     </div>
@@ -181,13 +204,14 @@
     <div class="bm-container">
       <div class="bm-f-cols">
         <div class="bm-f-col">
-          <a class="bm-footer-logo" href="/"><img src="/images/bora-logo.webp" alt="Bora Media logo" width="34" height="34"><span>Bora Media</span></a>
+          <a class="bm-footer-logo" href="/"><img src="/images/bora-logo.webp" alt="Bora Media Network logo" width="34" height="34"><span>Bora Media Network</span></a>
           <p>Data-driven marketing that delivers measurable growth.</p>
+          <p class="bm-nap">6915 Ranchview Dr NW #151, Calgary, AB T3G 1R8<br><a href="tel:+15879731859">+1 (587) 973-1859</a> · <a href="mailto:hello@boramedianetwork.com">hello@boramedianetwork.com</a></p>
           <div class="bm-social" aria-label="Social media"><a href="https://www.youtube.com/@BoraMediaAgency" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M23 12s0-3-1-4a3 3 0 0 0-2-2C18 5 12 5 12 5s-6 0-8 1a3 3 0 0 0-2 2C1 9 1 12 1 12s0 3 1 4a3 3 0 0 0 2 2c2 1 8 1 8 1s6 0 8-1a3 3 0 0 0 2-2c1-1 1-4 1-4ZM10 8l6 4-6 4V8Z" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/bora-media-network/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 8h2.9v13H3V8Zm6 0h2.8v1.8h.1c.4-.8 1.5-2 3.4-2 3.6 0 4.3 2.3 4.3 5.2V21H17V14.7c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V8Z" fill="currentColor"/></svg></a><a href="https://www.instagram.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 2H8A6 6 0 0 0 2 8v8a6 6 0 0 0 6 6h8a6 6 0 0 0 6-6V8a6 6 0 0 0-6-6Zm4 14a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4Zm-8 1.5A4.5 4.5 0 1 0 7.5 13 4.51 4.51 0 0 0 12 17.5Zm5-9.9a1.1 1.1 0 1 0-1.1-1.1 1.1 1.1 0 0 0 1.1 1.1Z" fill="currentColor"/></svg></a><a href="https://www.facebook.com/boramedianetwork/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.2l.8-3H14V9Z" fill="currentColor"/></svg></a></div>
         </div>
         <div class="bm-f-col"><h4>Services</h4><ul class="bm-f-links"><li><a href="/services/websites-landing-pages">Websites</a></li><li><a href="/services/digital-advertising">Digital Advertising</a></li><li><a href="/services#ai">AI Services</a></li><li><a href="/services#strategy">Strategy</a></li><li><a href="/services/marketing-automation">Automation</a></li><li><a href="/services/branding-design">Creative</a></li><li><a href="/services">All Services</a></li></ul></div>
         <div class="bm-f-col"><h4>Company</h4><ul class="bm-f-links"><li><a href="/about">About Us</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/careers">Careers</a></li><li><a href="/contact">Contact</a></li></ul></div>
-        <div class="bm-f-col"><h4>Resources</h4><ul class="bm-f-links"><li><a href="/blog">Blog</a></li><li><a href="/resources">Resource Library</a></li><li><a href="/training/digital-marketing-bootcamp">Marketing Bootcamp</a></li><li><a href="/resource/marketing-budget-calculator">Budget Calculator</a></li><li><a href="/resource/marketing-glossary">Marketing Glossary</a></li></ul></div>
+        <div class="bm-f-col"><h4>Resources</h4><ul class="bm-f-links"><li><a href="/blog">Blog</a></li><li><a href="/resources">Resource Library</a></li><li><a href="/training/digital-marketing-bootcamp">Marketing Bootcamp</a></li><li><a href="/resource/marketing-budget-calculator">Budget Calculator</a></li><li><a href="/resource/marketing-glossary">Marketing Glossary</a></li><li><a href="/faq">FAQ</a></li></ul></div>
       </div>
       <div class="bm-f-bottom">
         <p>&copy; <span id="year" class="current-year">2026</span> Bora Media Network. All rights reserved.</p>
