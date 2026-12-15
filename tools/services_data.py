@@ -21,7 +21,7 @@ CASES = {
     "telvara-website": ("Website: Telvara Solutions", "An editorial, high-trust website for a Calgary cloud and marketing consultancy."),
     "art-studio": ("932% ROAS for a Calgary art studio", "Clean conversion tracking and a conversion-first Google Ads build turned a skeptical owner into a believer."),
     "calgary-hotel": ("CA$3.88M conversion value from CA$91K spend", "Tracking, Performance Max and disciplined optimization for a Calgary hotel."),
-    "folding-door-manufacturer": ("11.65x ROI in six months", "Better attribution, lead routing and objection-led messaging for a Canadian manufacturer."),
+    "folding-door-company": ("11.65x ROI in six months", "Better attribution, lead routing and objection-led messaging for a Canadian manufacturer."),
     "optisage": ("Homepage CRO that tripled trial sign-ups", "Heatmaps, testing and a rebuilt homepage lifted conversions from 1.2% to 4.8%."),
     "plumbing": ("469% ROAS for a U.S. plumbing company", "Message and page match plus device-led optimization over six months."),
     "professional-services": ("58% more SQOs in 90 days", "A joined-up plan across ads, website, brand and automation for a B2B services firm."),
@@ -180,7 +180,7 @@ SERVICES = [
   ("How much should I spend on Meta?", "Enough to give each campaign room to learn. We will recommend a starting budget based on your cost per result goals and offer."),
   ("Do you manage Instagram too?", "Yes. Meta Ads covers Facebook, Instagram, Messenger and the Audience Network from one account."),
 ],
-"cases": ["hardy-bear-tree-removal", "professional-services", "folding-door-manufacturer"], "related": ["ad-creative", "google-ads", "landing-pages"],
+"cases": ["hardy-bear-tree-removal", "professional-services", "folding-door-company"], "related": ["ad-creative", "google-ads", "landing-pages"],
 },
 {
 "slug": "linkedin-ads", "name": "LinkedIn Ads", "cat": "advertising", "icon": "briefcase",
@@ -205,7 +205,7 @@ SERVICES = [
   ("Should we use Lead Gen Forms or our website?", "Both have a place. Lead Gen Forms reduce friction and boost volume, while website conversions often bring higher intent. We usually test both."),
   ("How do you measure lead quality?", "We connect LinkedIn leads to your CRM and track progression to meetings, opportunities and closed revenue."),
 ],
-"cases": ["professional-services", "folding-door-manufacturer"], "related": ["sales-enablement-material", "crm-implementation", "strategic-acquisition-mapping"],
+"cases": ["professional-services", "folding-door-company"], "related": ["sales-enablement-material", "crm-implementation", "strategic-acquisition-mapping"],
 },
 {
 "slug": "search-engine-optimization", "name": "Search Engine Optimization", "cat": "advertising", "icon": "rank",
@@ -256,7 +256,7 @@ SERVICES = [
   ("What is server-side tracking and do I need it?", "Server-side tagging sends data through your own server, improving accuracy and privacy control. It is valuable for higher-spend advertisers and e-commerce brands."),
   ("What does reporting include?", "A live dashboard with spend, leads, cost per lead, conversion rates and revenue by channel, plus a monthly written summary with recommendations."),
 ],
-"cases": ["alberta-furniture-retailer", "calgary-hotel", "folding-door-manufacturer"], "related": ["google-ads", "crm-implementation", "conversion-rate-optimization"],
+"cases": ["alberta-furniture-retailer", "calgary-hotel", "folding-door-company"], "related": ["google-ads", "crm-implementation", "conversion-rate-optimization"],
 },
 # ---------------------------------------------------------------- AI
 {
@@ -307,7 +307,7 @@ SERVICES = [
   ("Which tools do you use?", "Make, Zapier and n8n for workflows, plus AI models from leading providers, chosen based on the task, your budget and your data requirements."),
   ("What if an automation breaks?", "Each workflow has error handling and alerts. If something fails, the right person is notified with the details needed to fix it."),
 ],
-"cases": ["professional-services", "folding-door-manufacturer"], "related": ["ai-agent-creation", "email-sms-automation", "crm-implementation"],
+"cases": ["professional-services", "folding-door-company"], "related": ["ai-agent-creation", "email-sms-automation", "crm-implementation"],
 },
 {
 "slug": "ai-discovery-engine", "name": "AI Discovery Engine", "cat": "ai", "icon": "compass",
@@ -358,7 +358,7 @@ SERVICES = [
   ("What will I receive?", "A written strategy covering audience, positioning, channels, budget and KPIs, plus a 90-day action plan and measurement framework."),
   ("Is this suitable for small businesses?", "Yes. We scale the depth of the work to your size and budget. A focused plan is often most valuable for smaller teams with limited resources."),
 ],
-"cases": ["professional-services", "folding-door-manufacturer"], "related": ["strategic-acquisition-mapping", "consultancy", "tracking-and-analytics"],
+"cases": ["professional-services", "folding-door-company"], "related": ["strategic-acquisition-mapping", "consultancy", "tracking-and-analytics"],
 },
 {
 "slug": "strategic-acquisition-mapping", "name": "Strategic Acquisition Mapping", "cat": "strategy", "icon": "route",
@@ -383,7 +383,7 @@ SERVICES = [
   ("How long does it take?", "Most projects take three to six weeks, depending on the number of products, channels and data sources involved."),
   ("What do we get at the end?", "A visual acquisition map, stage-by-stage metrics, a sized list of opportunities and a prioritized action plan."),
 ],
-"cases": ["folding-door-manufacturer", "professional-services"], "related": ["digital-marketing-strategy", "tracking-and-analytics", "crm-implementation"],
+"cases": ["folding-door-company", "professional-services"], "related": ["digital-marketing-strategy", "tracking-and-analytics", "crm-implementation"],
 },
 {
 "slug": "consultancy", "name": "Consultancy", "cat": "strategy", "icon": "chat",
@@ -459,7 +459,7 @@ SERVICES = [
   ("How long does implementation take?", "A focused setup typically takes three to six weeks. Larger migrations or complex integrations can take longer."),
   ("Will this connect to our ad platforms?", "Yes. We can send qualified lead and sale data back to Google, Meta and LinkedIn to improve campaign optimization."),
 ],
-"cases": ["folding-door-manufacturer", "professional-services"], "related": ["email-sms-automation", "tracking-and-analytics", "ai-automation"],
+"cases": ["folding-door-company", "professional-services"], "related": ["email-sms-automation", "tracking-and-analytics", "ai-automation"],
 },
 # ---------------------------------------------------------------- CREATIVE
 {
@@ -560,7 +560,7 @@ SERVICES = [
   ("Will our team be able to edit the materials?", "Yes. We deliver editable templates in PowerPoint, Google Slides, Canva or Figma so your team can tailor them for each deal."),
   ("Do you write the content or just design it?", "Both. We can write from scratch, refine your existing content or design content your team provides."),
 ],
-"cases": ["professional-services", "folding-door-manufacturer"], "related": ["branding", "linkedin-ads", "graphic-design"],
+"cases": ["professional-services", "folding-door-company"], "related": ["branding", "linkedin-ads", "graphic-design"],
 },
 ]
 
