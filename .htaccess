@@ -16,7 +16,7 @@ RewriteRule ^(.+)/$ /$1 [R=301,L]
 # 02. DUPLICATE PAGES
 # ==========================================
 RewriteRule ^guides/?$ /resources [R=301,L]
-RewriteRule ^case-study/folding-door-manufacturer/?$ /case-study/folding-door-company [R=301,L]
+RewriteRule ^case-study/(alberta-furniture-retailer|red-deer-interior-design|plumbing|calgary-hotel|art-studio|folding-door-company|folding-door-manufacturer)(\.html)?/?$ /case-studies [R=301,L]
 RewriteRule ^webinars?/?$ /training/digital-marketing-bootcamp [R=301,L]
 
 # ==========================================

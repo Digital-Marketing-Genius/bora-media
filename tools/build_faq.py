@@ -27,7 +27,7 @@ FAQ = [
  ("How long until I see results?",
   "Most clients see measurable improvements within 30 to 60 days. Larger gains usually appear after about 90 days, once campaigns have learned from real conversion data and we have tested and optimized."),
  ("What if I am starting from nothing?",
-  "That is a great place to start. Several of our clients, including a St. Albert tree removal company and a Red Deer interior design studio, came to us with no ads, no tracking and no online lead flow. We built everything from scratch, starting with measurement."),
+  "That is a great place to start. Several of our clients, including a St. Albert tree removal company and an Edmonton pet store, came to us with no ads and no tracking. We built everything from scratch, starting with measurement."),
 ]),
 ("Working together", [
  ("Who will I work with?",

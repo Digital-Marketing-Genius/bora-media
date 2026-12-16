@@ -14,6 +14,7 @@ CATEGORIES = [
 CASES = {
     "alberta-furniture-retailer": ("$211K in online sales for an Alberta furniture retailer", "Audit, eCommerce tracking and a rebuilt Google Ads account turned unproven spend into 2.98x ROAS."),
     "red-deer-interior-design": ("$92.5K in online sales for a Red Deer design studio", "Built from zero: tracking, keyword research and optimization delivered 4.26x ROAS at a $0.77 CPC."),
+    "edmonton-pet-store": ("$60.5K in online sales at 9.1x ROAS for an Edmonton pet store", "Shopify tracking, Google Merchant Center, Google Ads and Meta took a traditional family store online."),
     "hardy-bear-tree-removal": ("379 leads at $13.42 each for Hardy Bear", "Google Ads, Meta, landing pages and FireSmart creative built a lead engine from zero for a St. Albert tree company."),
     "canstrux-website": ("Website: Canstrux Inc.", "A bold, lead-ready website for a Calgary home builder."),
     "cropmind-website": ("Website: CropMind", "A SaaS website that makes AI crop intelligence easy to buy."),
@@ -103,7 +104,7 @@ SERVICES = [
   ("Can you build on my current website platform?", "Yes. We can build within WordPress, Webflow, Shopify, HubSpot and most modern platforms, or create stand-alone pages on a fast subdomain."),
   ("Do you run the A/B tests too?", "Yes. We plan, launch and analyze tests, then roll out winners so your page keeps getting stronger."),
 ],
-"cases": ["hardy-bear-tree-removal", "plumbing", "art-studio"], "related": ["conversion-rate-optimization", "google-ads", "meta-ads"],
+"cases": ["hardy-bear-tree-removal", "hardybear-website"], "related": ["conversion-rate-optimization", "google-ads", "meta-ads"],
 },
 {
 "slug": "conversion-rate-optimization", "name": "Conversion-Rate Optimization", "cat": "websites", "icon": "trend",
@@ -128,7 +129,7 @@ SERVICES = [
   ("What tools do you use?", "We commonly use GA4, Google Tag Manager, Microsoft Clarity or Hotjar, and testing tools suited to your platform and budget."),
   ("Will testing slow down my site?", "We use lightweight methods and test only what is needed, so impact on speed is minimal. Winners are hard-coded once proven."),
 ],
-"cases": ["optisage", "plumbing"], "related": ["landing-pages", "tracking-and-analytics", "performance-websites"],
+"cases": ["optisage", "hardybear-website"], "related": ["landing-pages", "tracking-and-analytics", "performance-websites"],
 },
 # ---------------------------------------------------------------- ADVERTISING
 {
@@ -138,7 +139,7 @@ SERVICES = [
 "lede": "People search Google when they are ready to act. We build and manage Google Ads accounts that capture that demand profitably and prove the return.",
 "ov_h": "Capture demand the moment buyers are looking",
 "ov": ["Google Ads can be your most profitable channel or your biggest budget leak. The difference is usually in the details: keyword control, conversion tracking, bidding strategy and the landing page behind every ad.",
-       "We manage Google Ads with a profit-first mindset. That means tracking real outcomes like qualified leads and sales, structuring campaigns so budget goes to the searches that convert, and reporting in plain language. It is the same approach behind results like 932% ROAS for a Calgary art studio and CA$3.88M in conversion value for a Calgary hotel."],
+       "We manage Google Ads with a profit-first mindset. That means tracking real outcomes like qualified leads and sales, structuring campaigns so budget goes to the searches that convert, and reporting in plain language. It is the same approach behind results like 379 leads at $13.42 each for Hardy Bear and $60.5K in online sales at 9.1x ROAS for an Edmonton pet store."],
 "phases": [
   ("Account audit and tracking", "We find wasted spend and make sure every conversion is measured correctly.", ["Search term and waste analysis", "GA4 and Google Ads conversion setup", "Offline and CRM conversion import"]),
   ("Strategy and structure", "We build campaigns around intent, margin and the way your customers search.", ["Keyword and audience research", "Campaign and naming structure", "Budget and bid strategy plan"]),
@@ -155,7 +156,7 @@ SERVICES = [
   ("Do you use Performance Max?", "Yes, when it fits. We use Performance Max with strong conversion data, clear asset groups and brand safeguards, alongside Search campaigns that keep control over key terms."),
   ("How soon will I see results?", "Search campaigns often generate leads in the first weeks. Expect two to three months for optimization and bidding strategies to mature fully."),
 ],
-"cases": ["alberta-furniture-retailer", "red-deer-interior-design", "art-studio"], "related": ["landing-pages", "tracking-and-analytics", "meta-ads"],
+"cases": ["hardy-bear-tree-removal", "edmonton-pet-store"], "related": ["landing-pages", "tracking-and-analytics", "meta-ads"],
 },
 {
 "slug": "meta-ads", "name": "Meta Ads", "cat": "advertising", "icon": "social",
@@ -180,7 +181,7 @@ SERVICES = [
   ("How much should I spend on Meta?", "Enough to give each campaign room to learn. We will recommend a starting budget based on your cost per result goals and offer."),
   ("Do you manage Instagram too?", "Yes. Meta Ads covers Facebook, Instagram, Messenger and the Audience Network from one account."),
 ],
-"cases": ["hardy-bear-tree-removal", "professional-services", "folding-door-company"], "related": ["ad-creative", "google-ads", "landing-pages"],
+"cases": ["hardy-bear-tree-removal", "edmonton-pet-store", "professional-services"], "related": ["ad-creative", "google-ads", "landing-pages"],
 },
 {
 "slug": "linkedin-ads", "name": "LinkedIn Ads", "cat": "advertising", "icon": "briefcase",
@@ -205,7 +206,7 @@ SERVICES = [
   ("Should we use Lead Gen Forms or our website?", "Both have a place. Lead Gen Forms reduce friction and boost volume, while website conversions often bring higher intent. We usually test both."),
   ("How do you measure lead quality?", "We connect LinkedIn leads to your CRM and track progression to meetings, opportunities and closed revenue."),
 ],
-"cases": ["professional-services", "folding-door-company"], "related": ["sales-enablement-material", "crm-implementation", "strategic-acquisition-mapping"],
+"cases": ["professional-services"], "related": ["sales-enablement-material", "crm-implementation", "strategic-acquisition-mapping"],
 },
 {
 "slug": "search-engine-optimization", "name": "Search Engine Optimization", "cat": "advertising", "icon": "rank",
@@ -256,7 +257,7 @@ SERVICES = [
   ("What is server-side tracking and do I need it?", "Server-side tagging sends data through your own server, improving accuracy and privacy control. It is valuable for higher-spend advertisers and e-commerce brands."),
   ("What does reporting include?", "A live dashboard with spend, leads, cost per lead, conversion rates and revenue by channel, plus a monthly written summary with recommendations."),
 ],
-"cases": ["alberta-furniture-retailer", "calgary-hotel", "folding-door-company"], "related": ["google-ads", "crm-implementation", "conversion-rate-optimization"],
+"cases": ["edmonton-pet-store", "hardy-bear-tree-removal", "professional-services"], "related": ["google-ads", "crm-implementation", "conversion-rate-optimization"],
 },
 # ---------------------------------------------------------------- AI
 {
@@ -282,7 +283,7 @@ SERVICES = [
   ("Can it book appointments?", "Yes. Agents can check availability and book directly into Google Calendar, Outlook, Calendly and many booking tools."),
   ("Is customer data kept secure?", "We follow privacy best practices, limit data collection to what is needed and work with platforms that meet recognized security standards."),
 ],
-"cases": ["professional-services", "calgary-hotel"], "related": ["ai-automation", "crm-implementation", "email-sms-automation"],
+"cases": ["professional-services"], "related": ["ai-automation", "crm-implementation", "email-sms-automation"],
 },
 {
 "slug": "ai-automation", "name": "AI Automation", "cat": "ai", "icon": "spark",
@@ -307,7 +308,7 @@ SERVICES = [
   ("Which tools do you use?", "Make, Zapier and n8n for workflows, plus AI models from leading providers, chosen based on the task, your budget and your data requirements."),
   ("What if an automation breaks?", "Each workflow has error handling and alerts. If something fails, the right person is notified with the details needed to fix it."),
 ],
-"cases": ["professional-services", "folding-door-company"], "related": ["ai-agent-creation", "email-sms-automation", "crm-implementation"],
+"cases": ["professional-services"], "related": ["ai-agent-creation", "email-sms-automation", "crm-implementation"],
 },
 {
 "slug": "ai-discovery-engine", "name": "AI Discovery Engine", "cat": "ai", "icon": "compass",
@@ -358,7 +359,7 @@ SERVICES = [
   ("What will I receive?", "A written strategy covering audience, positioning, channels, budget and KPIs, plus a 90-day action plan and measurement framework."),
   ("Is this suitable for small businesses?", "Yes. We scale the depth of the work to your size and budget. A focused plan is often most valuable for smaller teams with limited resources."),
 ],
-"cases": ["professional-services", "folding-door-company"], "related": ["strategic-acquisition-mapping", "consultancy", "tracking-and-analytics"],
+"cases": ["professional-services", "hardy-bear-tree-removal"], "related": ["strategic-acquisition-mapping", "consultancy", "tracking-and-analytics"],
 },
 {
 "slug": "strategic-acquisition-mapping", "name": "Strategic Acquisition Mapping", "cat": "strategy", "icon": "route",
@@ -383,7 +384,7 @@ SERVICES = [
   ("How long does it take?", "Most projects take three to six weeks, depending on the number of products, channels and data sources involved."),
   ("What do we get at the end?", "A visual acquisition map, stage-by-stage metrics, a sized list of opportunities and a prioritized action plan."),
 ],
-"cases": ["folding-door-company", "professional-services"], "related": ["digital-marketing-strategy", "tracking-and-analytics", "crm-implementation"],
+"cases": ["professional-services"], "related": ["digital-marketing-strategy", "tracking-and-analytics", "crm-implementation"],
 },
 {
 "slug": "consultancy", "name": "Consultancy", "cat": "strategy", "icon": "chat",
@@ -408,7 +409,7 @@ SERVICES = [
   ("How is consultancy priced?", "We offer one-time audits, fixed-scope projects and monthly advisory retainers. We will recommend the right format after an intro call."),
   ("Do you offer fractional marketing leadership?", "Yes. For companies not ready for a full-time marketing leader, we can provide part-time strategic leadership on a monthly basis."),
 ],
-"cases": ["professional-services", "calgary-hotel"], "related": ["digital-marketing-strategy", "strategic-acquisition-mapping", "tracking-and-analytics"],
+"cases": ["professional-services", "hardy-bear-tree-removal"], "related": ["digital-marketing-strategy", "strategic-acquisition-mapping", "tracking-and-analytics"],
 },
 # ---------------------------------------------------------------- AUTOMATION
 {
@@ -434,7 +435,7 @@ SERVICES = [
   ("How many flows do we need?", "Most businesses benefit from five to eight core flows. We prioritize the ones with the highest expected revenue impact first."),
   ("Can you fix our email deliverability?", "Yes. We diagnose authentication, reputation and list health issues and put a plan in place to restore inbox placement."),
 ],
-"cases": ["professional-services", "art-studio"], "related": ["crm-implementation", "ai-automation", "ad-creative"],
+"cases": ["professional-services", "edmonton-pet-store"], "related": ["crm-implementation", "ai-automation", "ad-creative"],
 },
 {
 "slug": "crm-implementation", "name": "CRM Implementation", "cat": "automation", "icon": "database",
@@ -459,7 +460,7 @@ SERVICES = [
   ("How long does implementation take?", "A focused setup typically takes three to six weeks. Larger migrations or complex integrations can take longer."),
   ("Will this connect to our ad platforms?", "Yes. We can send qualified lead and sale data back to Google, Meta and LinkedIn to improve campaign optimization."),
 ],
-"cases": ["folding-door-company", "professional-services"], "related": ["email-sms-automation", "tracking-and-analytics", "ai-automation"],
+"cases": ["professional-services"], "related": ["email-sms-automation", "tracking-and-analytics", "ai-automation"],
 },
 # ---------------------------------------------------------------- CREATIVE
 {
@@ -510,7 +511,7 @@ SERVICES = [
   ("Can we get editable files?", "Yes. We provide source files and editable templates in Canva, Figma or Adobe formats, depending on what your team uses."),
   ("Do you offer monthly design support?", "Yes. Monthly design retainers give you a set amount of design time each month at a predictable cost."),
 ],
-"cases": ["professional-services", "art-studio"], "related": ["branding", "ad-creative", "sales-enablement-material"],
+"cases": ["professional-services", "hardy-bear-tree-removal"], "related": ["branding", "ad-creative", "sales-enablement-material"],
 },
 {
 "slug": "ad-creative", "name": "Ad Creative", "cat": "creative", "icon": "play",
@@ -535,7 +536,7 @@ SERVICES = [
   ("How many ads do we get?", "It depends on your package and spend level. Most programs deliver a batch of new concepts and variations every month."),
   ("Can you work with our in-house team?", "Yes. We often provide strategy, concepts and testing frameworks while your team handles parts of production."),
 ],
-"cases": ["art-studio", "plumbing"], "related": ["meta-ads", "graphic-design", "google-ads"],
+"cases": ["hardy-bear-tree-removal", "edmonton-pet-store"], "related": ["meta-ads", "graphic-design", "google-ads"],
 },
 {
 "slug": "sales-enablement-material", "name": "Sales Enablement Material", "cat": "creative", "icon": "doc",
@@ -560,7 +561,7 @@ SERVICES = [
   ("Will our team be able to edit the materials?", "Yes. We deliver editable templates in PowerPoint, Google Slides, Canva or Figma so your team can tailor them for each deal."),
   ("Do you write the content or just design it?", "Both. We can write from scratch, refine your existing content or design content your team provides."),
 ],
-"cases": ["professional-services", "folding-door-company"], "related": ["branding", "linkedin-ads", "graphic-design"],
+"cases": ["professional-services"], "related": ["branding", "linkedin-ads", "graphic-design"],
 },
 ]
 
